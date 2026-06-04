@@ -1,0 +1,46 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_smoke1_v2",
+  "benchmark": "swebench_verified",
+  "condition": "graph_pack",
+  "model_backend": "codex_cli",
+  "model_name": "gpt-5.5",
+  "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+  "image_digest": "sha256:f62f1a5e9b341b507a6c38fe794aa64df1c5ac378b1d89145e76c29ccdfefa02",
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+  "artifact_locations": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_smoke1_v2/raw/graph_pack/group_0/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_smoke1_v2/"
+  },
+  "metrics": {
+    "patch_nonempty": true,
+    "patch_applied": true,
+    "tests_recorded": true,
+    "telemetry_saved": true,
+    "evaluation_bundle_saved": true,
+    "metadata_confirms_codex_cli": true,
+    "metadata_confirms_gpt55": true,
+    "repair_env_attempted": true,
+    "repair_env_success": true,
+    "resolved": true,
+    "tests_passed": true,
+    "file_f1": 0.4,
+    "line_f1": 0.0,
+    "input_tokens": 349012,
+    "output_tokens": 2686,
+    "cached_input_tokens": 280192,
+    "injected_tokens_est": 1658,
+    "test_command_count": 1,
+    "failed_test_command_count": 0
+  },
+  "gate": {
+    "decision": "pass",
+    "reasons": [
+      "Codex CLI produced a nonempty workspace diff.",
+      "Patch application was recorded from the already-applied workspace diff.",
+      "The benchmark test command was recorded and passed.",
+      "Telemetry and evaluation bundle artifacts were saved and collected.",
+      "Metadata confirms codex_cli backend and gpt-5.5 model."
+    ]
+  }
+}

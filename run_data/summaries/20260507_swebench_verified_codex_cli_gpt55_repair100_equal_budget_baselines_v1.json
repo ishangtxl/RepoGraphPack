@@ -1,0 +1,256 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1",
+  "source_run_name": "20260508_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1",
+  "created_at": "2026-05-07T19:38:17+00:00",
+  "benchmark": "swebench_verified",
+  "model_backend": "codex_cli",
+  "provider": "Azure OpenAI",
+  "model": "gpt-5.5",
+  "source_run": "benchmark_runs/20260508_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1",
+  "paired_reference_run": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1",
+  "task_count": 100,
+  "conditions": [
+    "bm25_flat_equal_budget",
+    "hybrid_flat_equal_budget"
+  ],
+  "equal_budget_definition": {
+    "actual_condition_mapping": {
+      "bm25_flat_equal_budget": "bm25_flat",
+      "hybrid_flat_equal_budget": "hybrid_flat"
+    },
+    "disable_local_retrieval_gate": true,
+    "max_injected_files": 3,
+    "max_snippets_per_file": 2,
+    "matched_to": "graph_pack repair100 packing knobs, not actual realized token count",
+    "caveat": "Flat retrievers still used fewer realized injected tokens than graph_pack because selected snippets were shorter/sparser."
+  },
+  "image": {
+    "name": "registry.example.com/repo-graph-pack-benchmark:gpt55-codex-equal-budget-v1",
+    "digest": "sha256:fc4994a9a9e7aa4c18a4648dcbaf8c51209c89e295d4ed7c544bb507d66b487f",
+    "codex_cli_version": "codex-cli 0.128.0",
+    "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454"
+  },
+  "runtime": {
+    "max_turns": 20,
+    "approval_policy": "never",
+    "full_auto": true,
+    "sandbox": "workspace-write",
+    "git_commit": "d34f91b557e63ba726c297c1d93220bc7aef3d4d",
+    "manifest": "manifests/contextbench_verified_python.jsonl",
+    "manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+    "container_prefix": "gpt55-eqbudget-v1",
+    "container_count": 40,
+    "tasks_per_container": 5
+  },
+  "metrics": {
+    "bm25_flat_equal_budget": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 72,
+      "pass1": 0.72,
+      "pass1_ci95_low": 0.6251197129007884,
+      "pass1_ci95_high": 0.7986031478881379,
+      "tests_passed": 72,
+      "patch_nonempty": 100,
+      "patch_applied": 83,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 28,
+      "avg_input_tokens": 255922.64,
+      "avg_output_tokens": 2387.5,
+      "avg_injected_tokens_est": 949.79,
+      "avg_injected_chars": 3798.93,
+      "resolved_per_1m_input_tokens": 2.813350159251249,
+      "resolved_per_1m_total_io_tokens": 2.7873470240076523,
+      "resolved_per_1m_injected_tokens_est": 758.0623085103023,
+      "failure_categories": {
+        "patch_apply_failure": 17,
+        "repair_env_failure": 1,
+        "resolved": 72,
+        "test_dependency_failure": 1,
+        "test_failure_after_valid_env": 9
+      },
+      "artifact_counts": {
+        "summary_json": 20,
+        "metadata_json": 20,
+        "metrics_jsonl": 20,
+        "telemetry_jsonl_gz": 20,
+        "evaluation_bundles_tar_gz": 20,
+        "evaluation_bundle_json": 100,
+        "context_report_md": 100
+      }
+    },
+    "hybrid_flat_equal_budget": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 75,
+      "pass1": 0.75,
+      "pass1_ci95_low": 0.656955364519384,
+      "pass1_ci95_high": 0.8245478863771232,
+      "tests_passed": 75,
+      "patch_nonempty": 100,
+      "patch_applied": 85,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 25,
+      "avg_input_tokens": 258439.33,
+      "avg_output_tokens": 2335.16,
+      "avg_injected_tokens_est": 961.07,
+      "avg_injected_chars": 3844.34,
+      "resolved_per_1m_input_tokens": 2.902035073376796,
+      "resolved_per_1m_total_io_tokens": 2.8760481901431385,
+      "resolved_per_1m_injected_tokens_est": 780.3802012340412,
+      "failure_categories": {
+        "patch_apply_failure": 14,
+        "repair_env_failure": 1,
+        "resolved": 75,
+        "test_dependency_failure": 1,
+        "test_failure_after_valid_env": 9
+      },
+      "artifact_counts": {
+        "summary_json": 20,
+        "metadata_json": 20,
+        "metrics_jsonl": 20,
+        "telemetry_jsonl_gz": 20,
+        "evaluation_bundles_tar_gz": 20,
+        "evaluation_bundle_json": 100,
+        "context_report_md": 100
+      }
+    }
+  },
+  "paired_vs_graph_pack": {
+    "bm25_flat_equal_budget": {
+      "graph_pack_win": 17,
+      "bm25_flat_equal_budget_win": 8,
+      "tie_resolved": 64,
+      "tie_unresolved": 11,
+      "discordant_pairs": 25,
+      "exact_two_sided_sign_test_p": 0.10775214433670044
+    },
+    "hybrid_flat_equal_budget": {
+      "graph_pack_win": 12,
+      "hybrid_flat_equal_budget_win": 6,
+      "tie_resolved": 69,
+      "tie_unresolved": 13,
+      "discordant_pairs": 18,
+      "exact_two_sided_sign_test_p": 0.237884521484375
+    }
+  },
+  "paired_statistical_tests_vs_graph_pack": {
+    "bm25_flat_equal_budget": {
+      "test": "exact two-sided sign test on discordant paired outcomes",
+      "p_value": 0.10775214433670044
+    },
+    "hybrid_flat_equal_budget": {
+      "test": "exact two-sided sign test on discordant paired outcomes",
+      "p_value": 0.237884521484375
+    }
+  },
+  "artifact_counts_total": {
+    "summary_json": 40,
+    "metadata_json": 40,
+    "metrics_jsonl": 40,
+    "telemetry_jsonl_gz": 40,
+    "evaluation_bundles_tar_gz": 40,
+    "evaluation_bundle_json": 200,
+    "context_report_md": 200
+  },
+  "baseline_reference": {
+    "graph_pack_original_paired": {
+      "resolved": 81,
+      "pass1": 0.81,
+      "avg_input_tokens": 287823.19,
+      "avg_output_tokens": 2641.9,
+      "avg_injected_tokens_est": 1990.12
+    },
+    "bm25_flat_original_paired": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 56,
+      "pass1": 0.56,
+      "pass1_ci95_low": 0.4622810465167699,
+      "pass1_ci95_high": 0.6532797336983921,
+      "tests_passed": 57,
+      "patch_nonempty": 100,
+      "patch_applied": 69,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 43,
+      "avg_input_tokens": 122032.69,
+      "avg_output_tokens": 1256.34,
+      "avg_injected_tokens_est": 747.61,
+      "resolved_per_1m_input_tokens": 4.588934325712234,
+      "resolved_per_1m_total_io_tokens": 4.542172162438135,
+      "resolved_per_1m_injected_tokens_est": 749.0536509677506,
+      "failure_categories": {
+        "patch_apply_failure": 31,
+        "python_version_compatibility_failure": 1,
+        "resolved": 56,
+        "test_failure_after_valid_env": 11,
+        "repair_env_failure": 1
+      }
+    },
+    "hybrid_flat_original_paired": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 53,
+      "pass1": 0.53,
+      "pass1_ci95_low": 0.4328885697009936,
+      "pass1_ci95_high": 0.6248918204065872,
+      "tests_passed": 55,
+      "patch_nonempty": 100,
+      "patch_applied": 62,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 45,
+      "avg_input_tokens": 127022.92,
+      "avg_output_tokens": 1196.84,
+      "avg_injected_tokens_est": 748.83,
+      "resolved_per_1m_input_tokens": 4.172475329649169,
+      "resolved_per_1m_total_io_tokens": 4.133528248688034,
+      "resolved_per_1m_injected_tokens_est": 707.770789097659,
+      "failure_categories": {
+        "patch_apply_failure": 38,
+        "python_version_compatibility_failure": 1,
+        "resolved": 53,
+        "test_failure_after_valid_env": 6,
+        "test_dependency_failure": 1,
+        "repair_env_failure": 1
+      }
+    }
+  },
+  "paper_interpretation": {
+    "headline": "Equal-budget flat baselines close much of the original flat-vs-graph repair gap; graph_pack remains higher as a point estimate but the paired differences are not statistically significant on this 100-task slice.",
+    "claim": "Part of the original graph_pack gain is explained by the conservative flat context packing budget. Under matched packing-budget controls, graph_pack still has a higher point estimate than both flat baselines (81/100 vs 72/100 and 75/100), but the paired sign tests are not significant at 0.05.",
+    "token_budget_caveat": "The equal-budget run matches graph_pack packing knobs rather than exact realized injected-token count; actual flat injected tokens remain lower than graph_pack.",
+    "draft1_wording": "Do not write that equal-budget flat baselines are statistically beaten. Write that GraphPack retains a point-estimate advantage under matched packing-budget controls, while the budget-control experiment shows context budget explains part of the original flat-baseline gap."
+  },
+  "artifact_locations": {
+    "report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1.md",
+    "summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1.json",
+    "per_task_csv": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1_per_task.csv",
+    "source_benchmark_report": "benchmark_runs/20260508_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1/reports/benchmark_report.md",
+    "source_repair_metrics": "benchmark_runs/20260508_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1/reports/repair_metrics.csv",
+    "source_per_task_metrics": "benchmark_runs/20260508_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1/reports/per_task_metrics.csv"
+  }
+}

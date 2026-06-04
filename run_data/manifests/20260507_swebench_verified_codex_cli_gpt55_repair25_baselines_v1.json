@@ -1,0 +1,285 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1",
+  "created_at": "2026-05-07T02:10:41Z",
+  "purpose": "paired Pass@1 baseline collection for the same 25 SWE-bench Verified tasks as graph_pack repair25_v2",
+  "benchmark": "swebench_verified",
+  "model_backend": "codex_cli",
+  "provider": "Azure OpenAI",
+  "model_name": "gpt-5.5",
+  "conditions_to_run": [
+    "bm25_flat",
+    "hybrid_flat",
+    "graph_pack_no_call"
+  ],
+  "reused_condition": {
+    "condition": "graph_pack",
+    "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair25_v2",
+    "summary_path": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair25_v2.json",
+    "resolved": 23,
+    "task_count": 25,
+    "pass1": 0.92
+  },
+  "task_count": 25,
+  "task_ids": [
+    "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+    "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+    "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+    "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+    "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+    "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+    "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+    "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+    "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__deb49033",
+    "SWE-Bench-Verified__python__maintenance__bugfix__71f348da",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1d90db61",
+    "SWE-Bench-Verified__python__maintenance__bugfix__e5a3bf2a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__93721db4",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1a760e52",
+    "SWE-Bench-Verified__python__maintenance__bugfix__55a3ef80",
+    "SWE-Bench-Verified__python__maintenance__bugfix__9a05fe0c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2d5d4dcd",
+    "SWE-Bench-Verified__python__maintenance__bugfix__12d848d7"
+  ],
+  "tasks": [
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+      "repo": "pydata/xarray",
+      "base_commit": "851dadeb0338403e5021c3fbe80cbc9127ee672d",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_computation.py::test_where_attrs"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "1c8668b0a021832386470ddf740d834e02c66f69",
+      "test_commands": [
+        "python3 -m pytest sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_fit_predict_n_init sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_fit_predict_n_init"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+      "repo": "django/django",
+      "base_commit": "e972620ada4f9ed7bc57f28e133e85c85b0a7b20",
+      "test_commands": [
+        "python3 -m pytest tests/queries/test_bulk_update.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "ac2b7599d212af7d04649959ce6926c63c3133fa",
+      "test_commands": [
+        "python3 -m pytest tests/test_ext_inheritance_diagram.py::test_inheritance_diagram_svg_html"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+      "repo": "django/django",
+      "base_commit": "d01709aae21de9cd2565b9c52f32732ea28a2d98",
+      "test_commands": [
+        "python3 -m pytest tests/utils_tests/test_datastructures.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+      "repo": "astropy/astropy",
+      "base_commit": "80c3854a5f4f4a6ab86c03d9db7854767fcd83c1",
+      "test_commands": [
+        "python3 -m pytest astropy/io/fits/tests/test_header.py::TestHeaderFunctions::test_long_string_value_with_quotes"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+      "repo": "django/django",
+      "base_commit": "884b4c27f506b3c29d58509fc83a35c30ea10d94",
+      "test_commands": [
+        "python3 -m pytest tests/custom_lookups/tests.py tests/model_fields/test_jsonfield.py tests/schema/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+      "repo": "pydata/xarray",
+      "base_commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_weighted.py::test_weighted_sum_of_weights_bool xarray/tests/test_weighted.py::test_weighted_mean_bool"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+      "repo": "astropy/astropy",
+      "base_commit": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+      "test_commands": [
+        "python3 -m pytest astropy/nddata/mixins/tests/test_ndarithmetic.py::test_nddata_bitmask_arithmetic"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+      "repo": "pydata/xarray",
+      "base_commit": "37522e991a32ee3c0ad1a5ff8afe8e3eb1885550",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_coding.py::test_decode_signed_from_unsigned[1] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[2] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[4] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[8]"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+      "repo": "django/django",
+      "base_commit": "69331bb851c34f05bc77e9fc24020fe6908b9cd5",
+      "test_commands": [
+        "python3 -m pytest tests/template_tests/templatetags/inclusion.py tests/template_tests/test_custom.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a2a1b0a11b993fe5f8fab64b6161e99243a6393c",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_category.py::test_no_deprecation_on_empty_data"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+      "repo": "pallets/flask",
+      "base_commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "test_commands": [
+        "python3 -m pytest tests/test_blueprints.py::test_empty_name_not_allowed"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+      "repo": "sympy/sympy",
+      "base_commit": "fdc707f73a65a429935c01532cd3970d3355eab6",
+      "test_commands": []
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "4b452338f914d4f6b54704222d70ae8a746e3db5",
+      "test_commands": [
+        "python3 -m pytest tests/test_domain_py.py::test_info_field_list_var"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__deb49033",
+      "repo": "astropy/astropy",
+      "base_commit": "6500928dc0e57be8f06d1162eacc3ba5e2eff692",
+      "test_commands": [
+        "python3 -m pytest astropy/coordinates/tests/test_intermediate_transformations.py::test_itrs_topo_to_altaz_with_refraction astropy/coordinates/tests/test_intermediate_transformations.py::test_itrs_topo_to_hadec_with_refraction astropy/coordinates/tests/test_intermediate_transformations.py::test_cirs_itrs_topo astropy/coordinates/tests/test_intermediate_transformations.py::test_itrs_straight_overhead"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__71f348da",
+      "repo": "astropy/astropy",
+      "base_commit": "0df94ff7097961e92fd7812036a24b145bc13ca8",
+      "test_commands": [
+        "python3 -m pytest astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py::test_coupled_world_slicing"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1d90db61",
+      "repo": "astropy/astropy",
+      "base_commit": "1a4462d72eb03f30dc83a879b1dd57aac8b2c18b",
+      "test_commands": [
+        "python3 -m pytest astropy/coordinates/tests/test_sky_coord.py::test_subclass_property_exception_error"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__e5a3bf2a",
+      "repo": "astropy/astropy",
+      "base_commit": "c0a24c1dc957a3b565294213f435fefb2ec99714",
+      "test_commands": [
+        "python3 -m pytest astropy/io/fits/tests/test_diff.py::TestDiff::test_identical_tables astropy/io/fits/tests/test_diff.py::TestDiff::test_different_table_data"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__93721db4",
+      "repo": "django/django",
+      "base_commit": "838e432e3e5519c5383d12018e6c78f8ec7833c1",
+      "test_commands": [
+        "python3 -m pytest tests/aggregation/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1a760e52",
+      "repo": "django/django",
+      "base_commit": "d26b2424437dabeeca94d7900b37d2df4410da0c",
+      "test_commands": [
+        "python3 -m pytest tests/auth_tests/test_validators.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__55a3ef80",
+      "repo": "django/django",
+      "base_commit": "e6588aa4e793b7f56f4cadbfa155b581e0efc59a",
+      "test_commands": [
+        "python3 -m pytest tests/model_forms/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__9a05fe0c",
+      "repo": "django/django",
+      "base_commit": "19fc6376ce67d01ca37a91ef2f55ef769f50513a",
+      "test_commands": [
+        "python3 -m pytest tests/delete/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2d5d4dcd",
+      "repo": "django/django",
+      "base_commit": "1f8382d34d54061eddc41df6994e20ee38c60907",
+      "test_commands": [
+        "python3 -m pytest tests/admin_filters/tests.py tests/model_fields/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__12d848d7",
+      "repo": "django/django",
+      "base_commit": "21b1d239125f1228e579b1ce8d94d4d5feadd2a6",
+      "test_commands": [
+        "python3 -m pytest tests/model_forms/tests.py"
+      ]
+    }
+  ],
+  "source_manifest": "manifests/repair_slice_25.jsonl",
+  "source_manifest_sha256": "28b0b9fd14f7fb6ee30a04da17946c30b7315f908b27de98929105bacd7f1bed",
+  "image": {
+    "registry": "registry.example.com",
+    "repository": "repo-graph-pack-benchmark",
+    "tag": "gpt55-codex-repair25-v2",
+    "digest": "sha256:ce5f00f70eceb3188b97817de53b77ee6819a05104c1387e69ffe31c497d1400"
+  },
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog": {
+    "path": "model-catalogs/gpt-5.5-400k.json",
+    "container_path": "/app/model-catalogs/gpt-5.5-400k.json",
+    "sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454"
+  },
+  "codex_settings": {
+    "RGP_CODEX_FULL_AUTO": "true",
+    "RGP_CODEX_APPROVAL_POLICY": "never",
+    "RGP_CODEX_SANDBOX": "workspace-write",
+    "manual_task_specific_intervention_after_failure": false
+  },
+  "pass1_contract": {
+    "one_first_attempt_per_task": true,
+    "no_manual_patch_selection": true,
+    "no_reranking_multiple_patches": true,
+    "official_harness_decides_resolved": true,
+    "invalid_infrastructure_failures_not_counted_as_benchmark_results": true
+  },
+  "launch_command": "AZURE_OPENAI_BASE_URL=\"https://amuly-mh65e9uu-eastus2.cognitiveservices.azure.com/openai/v1\" \\\nAZURE_OPENAI_DEPLOYMENT=\"gpt-5.5\" \\\nRGP_CODEX_FULL_AUTO=true \\\nRGP_CODEX_APPROVAL_POLICY=never \\\nRGP_CODEX_SANDBOX=workspace-write \\\n./scripts/deploy_parallel_benchmark.sh \\\n  --benchmark swebench_verified \\\n  --manifest manifests/repair_slice_25.jsonl \\\n  --conditions bm25_flat,hybrid_flat,graph_pack_no_call \\\n  --run-name 20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1 \\\n  --container-prefix gpt55-codex-repair25-base-v1 \\\n  --model-backend codex_cli \\\n  --model-name gpt-5.5 \\\n  --image-tag gpt55-codex-repair25-v2 \\\n  --tasks-per-container 1 \\\n  --max-concurrent 5",
+  "expected_output": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1/raw/<condition>/group_<id>/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1/",
+    "run_data_summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1.json",
+    "run_data_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1.md",
+    "paired_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair25_paired_comparison.md"
+  }
+}

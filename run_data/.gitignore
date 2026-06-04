@@ -1,0 +1,25 @@
+# Keep the run-data scaffold and lightweight index files tracked, but avoid
+# accidentally committing large benchmark payloads.
+*
+!.gitignore
+!README.md
+!manifests/
+!manifests/.gitkeep
+!manifests/**
+!reports/
+!reports/.gitkeep
+!reports/**
+!summaries/
+!summaries/.gitkeep
+!summaries/**
+
+# Keep heavy/raw benchmark payloads out of the curated registry.
+raw/
+downloads/
+workspaces/
+container_logs/
+*.log
+*.jsonl.gz
+*.tar
+*.tar.gz
+*.zip

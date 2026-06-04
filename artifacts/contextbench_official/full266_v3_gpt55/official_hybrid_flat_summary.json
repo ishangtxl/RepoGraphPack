@@ -1,0 +1,40 @@
+{
+  "aggregate": {
+    "editloc": {
+      "precision": 0.9673109721432632,
+      "recall": 0.07143306954386112
+    },
+    "final_file": {
+      "coverage": 0.08275862068965517,
+      "precision": 0.12244897959183673
+    },
+    "final_line": {
+      "coverage": 0.002917777451247927,
+      "precision": 0.018410596026490065
+    },
+    "final_span": {
+      "coverage": 0.0021207087955390966,
+      "precision": 0.015755839576906128
+    },
+    "final_symbol": {
+      "coverage": 0.0023003614853762734,
+      "precision": 0.025089605734767026
+    },
+    "num_total": 262,
+    "num_valid": 261,
+    "traj_auc_file": 0.10489113908654135,
+    "traj_auc_line": 0.002048821940309033,
+    "traj_auc_span": 0.0015701859704163718,
+    "traj_auc_symbol": 0.009677898375216381,
+    "traj_redundancy_file": 0.0,
+    "traj_redundancy_line": 0.0,
+    "traj_redundancy_span": 0.0,
+    "traj_redundancy_symbol": 0.0
+  },
+  "condition": "hybrid_flat",
+  "official_errors": {
+    "no_context_extracted": 1
+  },
+  "official_total": 262,
+  "official_valid": 261
+}

@@ -1,0 +1,38 @@
+{
+  "aggregate": {
+    "editloc": {
+      "precision": 0.9673202614379085,
+      "recall": 0.07135819550133116
+    },
+    "final_file": {
+      "coverage": 0.2699724517906336,
+      "precision": 0.24936386768447838
+    },
+    "final_line": {
+      "coverage": 0.057669328973020566,
+      "precision": 0.11604657048848392
+    },
+    "final_span": {
+      "coverage": 0.06067921238993754,
+      "precision": 0.11651907367326274
+    },
+    "final_symbol": {
+      "coverage": 0.10377668308702792,
+      "precision": 0.1271629778672032
+    },
+    "num_total": 262,
+    "num_valid": 262,
+    "traj_auc_file": 0.36290370994569465,
+    "traj_auc_line": 0.07592409878964014,
+    "traj_auc_span": 0.07996183338885669,
+    "traj_auc_symbol": 0.1430543932978509,
+    "traj_redundancy_file": 0.0,
+    "traj_redundancy_line": 0.0,
+    "traj_redundancy_span": 0.0,
+    "traj_redundancy_symbol": 0.0
+  },
+  "condition": "graph_pack_no_call",
+  "official_errors": {},
+  "official_total": 262,
+  "official_valid": 262
+}

@@ -1,0 +1,215 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_paired_comparison_v1",
+  "created_at": "2026-05-07T05:11:02Z",
+  "benchmark": "swebench_verified",
+  "model_backend": "codex_cli",
+  "provider": "Azure OpenAI",
+  "model": "gpt-5.5",
+  "source_run": "20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1",
+  "task_count": 100,
+  "conditions": [
+    "bm25_flat",
+    "hybrid_flat",
+    "graph_pack_no_call",
+    "graph_pack"
+  ],
+  "metrics": {
+    "bm25_flat": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 56,
+      "pass1": 0.56,
+      "pass1_ci95_low": 0.4622810465167699,
+      "pass1_ci95_high": 0.6532797336983921,
+      "tests_passed": 57,
+      "patch_nonempty": 100,
+      "patch_applied": 69,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 43,
+      "avg_input_tokens": 122032.69,
+      "avg_output_tokens": 1256.34,
+      "avg_injected_tokens_est": 747.61,
+      "resolved_per_1m_input_tokens": 4.588934325712234,
+      "resolved_per_1m_total_io_tokens": 4.542172162438135,
+      "resolved_per_1m_injected_tokens_est": 749.0536509677506,
+      "failure_categories": {
+        "patch_apply_failure": 31,
+        "python_version_compatibility_failure": 1,
+        "resolved": 56,
+        "test_failure_after_valid_env": 11,
+        "repair_env_failure": 1
+      }
+    },
+    "hybrid_flat": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 53,
+      "pass1": 0.53,
+      "pass1_ci95_low": 0.4328885697009936,
+      "pass1_ci95_high": 0.6248918204065872,
+      "tests_passed": 55,
+      "patch_nonempty": 100,
+      "patch_applied": 62,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 45,
+      "avg_input_tokens": 127022.92,
+      "avg_output_tokens": 1196.84,
+      "avg_injected_tokens_est": 748.83,
+      "resolved_per_1m_input_tokens": 4.172475329649169,
+      "resolved_per_1m_total_io_tokens": 4.133528248688034,
+      "resolved_per_1m_injected_tokens_est": 707.770789097659,
+      "failure_categories": {
+        "patch_apply_failure": 38,
+        "python_version_compatibility_failure": 1,
+        "resolved": 53,
+        "test_failure_after_valid_env": 6,
+        "test_dependency_failure": 1,
+        "repair_env_failure": 1
+      }
+    },
+    "graph_pack_no_call": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 78,
+      "pass1": 0.78,
+      "pass1_ci95_low": 0.6892964648501421,
+      "pass1_ci95_high": 0.8499871761539459,
+      "tests_passed": 78,
+      "patch_nonempty": 100,
+      "patch_applied": 87,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 22,
+      "avg_input_tokens": 302458.29,
+      "avg_output_tokens": 2706.95,
+      "avg_injected_tokens_est": 1982.42,
+      "resolved_per_1m_input_tokens": 2.5788679820943243,
+      "resolved_per_1m_total_io_tokens": 2.5559922879814225,
+      "resolved_per_1m_injected_tokens_est": 393.4585002169066,
+      "failure_categories": {
+        "resolved": 78,
+        "python_version_compatibility_failure": 1,
+        "patch_apply_failure": 13,
+        "test_failure_after_valid_env": 7,
+        "test_dependency_failure": 1
+      }
+    },
+    "graph_pack": {
+      "expected_tasks": 100,
+      "present_tasks": 100,
+      "valid_tasks": 100,
+      "missing_tasks": [],
+      "workspace_setup_failures": 0,
+      "resolved": 81,
+      "pass1": 0.81,
+      "pass1_ci95_low": 0.7222115462093562,
+      "pass1_ci95_high": 0.8748524849023126,
+      "tests_passed": 81,
+      "patch_nonempty": 100,
+      "patch_applied": 90,
+      "patch_application_recorded": 100,
+      "tests_recorded": 100,
+      "telemetry_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 19,
+      "avg_input_tokens": 287823.19,
+      "avg_output_tokens": 2641.9,
+      "avg_injected_tokens_est": 1990.12,
+      "resolved_per_1m_input_tokens": 2.81422772084487,
+      "resolved_per_1m_total_io_tokens": 2.788631157017871,
+      "resolved_per_1m_injected_tokens_est": 407.01063252467185,
+      "failure_categories": {
+        "resolved": 81,
+        "python_version_compatibility_failure": 1,
+        "test_failure_after_valid_env": 6,
+        "patch_apply_failure": 10,
+        "test_dependency_failure": 1,
+        "repair_env_failure": 1
+      }
+    }
+  },
+  "paired_vs_graph_pack": {
+    "bm25_flat": {
+      "graph_pack_win": 34,
+      "tie_unresolved": 10,
+      "tie_resolved": 47,
+      "bm25_flat_win": 9
+    },
+    "hybrid_flat": {
+      "graph_pack_win": 36,
+      "tie_unresolved": 11,
+      "tie_resolved": 45,
+      "hybrid_flat_win": 8
+    },
+    "graph_pack_no_call": {
+      "tie_resolved": 75,
+      "tie_unresolved": 16,
+      "graph_pack_win": 6,
+      "graph_pack_no_call_win": 3
+    }
+  },
+  "validity_gate": {
+    "all_expected_tasks_present": true,
+    "all_eval_bundles_saved": true,
+    "all_telemetry_saved": true,
+    "all_patches_nonempty": true,
+    "all_patch_application_recorded": true,
+    "all_tests_recorded": true,
+    "infrastructure_failures": 0
+  },
+  "gate_decision": "pass_paired_100_validity",
+  "artifact_locations": {
+    "run_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1/",
+    "paired_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_comparison_v1.md",
+    "paired_summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_comparison_v1.json",
+    "paired_per_task_csv": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_comparison_v1_per_task.csv"
+  },
+  "paired_statistical_tests_vs_graph_pack": {
+    "bm25_flat": {
+      "test": "two_sided_exact_sign_test_on_discordant_pairs",
+      "graph_pack_wins": 34,
+      "baseline_wins": 9,
+      "discordant_pairs": 43,
+      "p_value": 0.00017015517460094998,
+      "interpretation": "significant_graph_pack_gain"
+    },
+    "hybrid_flat": {
+      "test": "two_sided_exact_sign_test_on_discordant_pairs",
+      "graph_pack_wins": 36,
+      "baseline_wins": 8,
+      "discordant_pairs": 44,
+      "p_value": 2.5448598648836196e-05,
+      "interpretation": "significant_graph_pack_gain"
+    },
+    "graph_pack_no_call": {
+      "test": "two_sided_exact_sign_test_on_discordant_pairs",
+      "graph_pack_wins": 6,
+      "baseline_wins": 3,
+      "discordant_pairs": 9,
+      "p_value": 0.5078125,
+      "interpretation": "no_significant_difference"
+    }
+  },
+  "paper_interpretation": {
+    "repair_claim": "graph_pack shows a strong paired Pass@1 gain over flat bm25_flat and hybrid_flat baselines on the 100-task SWE-bench Verified slice",
+    "call_expansion_claim": "graph_pack is not significantly better than graph_pack_no_call on Pass@1 in this slice; call expansion remains an honest ablation rather than a proven repair improvement",
+    "validity_wording": "patch_nonempty, tests_recorded, telemetry, and eval bundles are complete; patch_applied is reported as an outcome count and is not 100/100 for every condition"
+  }
+}

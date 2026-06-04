@@ -1,0 +1,42 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair25_v1",
+  "benchmark": "swebench_verified",
+  "condition": "graph_pack",
+  "model_backend": "codex_cli",
+  "model_name": "gpt-5.5",
+  "provider": "Azure OpenAI",
+  "task_count": 25,
+  "image_digest": "sha256:fe2f19c1b7c2f5b6d4d89de5aa515b2facb751ac9119004cb9462c1a25289950",
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+  "artifact_locations": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_repair25_v1/raw/graph_pack/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair25_v1/"
+  },
+  "metrics": {
+    "completed_tasks": 0,
+    "valid_eval_bundles": 0,
+    "infrastructure_failures": 25,
+    "resolved": 0,
+    "pass1": null,
+    "patch_nonempty_count": 0,
+    "patch_applied_count": 0,
+    "tests_recorded_count": 0,
+    "telemetry_saved_groups": 0,
+    "eval_bundle_saved_count": 0,
+    "failure_category_counts": {
+      "manifest_missing_in_image": 25
+    }
+  },
+  "per_task": [],
+  "gate": {
+    "decision": "fail_infrastructure",
+    "reasons": [
+      "manifest_missing_in_image"
+    ],
+    "notes": [
+      "Invalid run: manifests/repair_slice_25.jsonl was created after the v5 image build and was not present inside ACI. No Pass@1 result reported. Same 25-task manifest will be rerun with a rebuilt image and v2 suffix."
+    ]
+  },
+  "status": "collected_invalid"
+}

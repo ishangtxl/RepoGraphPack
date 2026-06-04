@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RepoGraphPack Codex Smoke Summary",
+  "type": "object",
+  "required": [
+    "run_name",
+    "benchmark",
+    "model_backend",
+    "model_name",
+    "task_id",
+    "gate"
+  ],
+  "properties": {
+    "run_name": { "type": "string" },
+    "benchmark": { "type": "string" },
+    "condition": { "type": "string" },
+    "model_backend": { "type": "string" },
+    "model_name": { "type": "string" },
+    "task_id": { "type": "string" },
+    "image_digest": { "type": ["string", "null"] },
+    "codex_cli_version": { "type": ["string", "null"] },
+    "model_catalog_sha256": { "type": ["string", "null"] },
+    "artifact_locations": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "patch_nonempty": { "type": ["boolean", "null"] },
+        "patch_applied": { "type": ["boolean", "null"] },
+        "tests_recorded": { "type": ["boolean", "null"] },
+        "telemetry_saved": { "type": ["boolean", "null"] },
+        "evaluation_bundle_saved": { "type": ["boolean", "null"] },
+        "resolved": { "type": ["boolean", "null"] },
+        "tests_passed": { "type": ["boolean", "null"] },
+        "input_tokens": { "type": ["number", "null"] },
+        "output_tokens": { "type": ["number", "null"] }
+      },
+      "additionalProperties": true
+    },
+    "gate": {
+      "type": "object",
+      "required": ["decision"],
+      "properties": {
+        "decision": { "enum": ["pass", "fail", "rerun", "pending"] },
+        "reasons": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

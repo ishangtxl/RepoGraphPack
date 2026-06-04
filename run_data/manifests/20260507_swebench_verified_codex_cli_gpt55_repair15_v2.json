@@ -1,0 +1,88 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair15_v2",
+  "status": "collected",
+  "created_at": "2026-05-07",
+  "purpose": "Rerun the 15-task SWE-bench Verified stability slice after fixing nested test command derivation and Astropy setuptools handling.",
+  "benchmark": "swebench_verified",
+  "manifest": "manifests/repair_slice_15.jsonl",
+  "task_ids": [
+    "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+    "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+    "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+    "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+    "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+    "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+    "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+    "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+    "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a"
+  ],
+  "conditions": [
+    "graph_pack"
+  ],
+  "tasks_per_container": 1,
+  "max_concurrent": 5,
+  "model_backend": "codex_cli",
+  "model_name": "gpt-5.5",
+  "provider": "Azure OpenAI",
+  "azure": {
+    "resource_group": "rg-repo-graph-pack-benchmark",
+    "acr_name": "crrepographpack",
+    "storage_account": "strepographpack",
+    "file_share": "benchmark-results",
+    "container_prefix": "gpt55-codex-repair15-v2"
+  },
+  "codex": {
+    "full_auto": true,
+    "approval_policy": "never",
+    "sandbox": "workspace-write",
+    "model_catalog_path": "/app/model-catalogs/gpt-5.5-400k.json",
+    "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+    "cli_version": "codex-cli 0.128.0"
+  },
+  "image": {
+    "repository": "repo-graph-pack-benchmark",
+    "tag": "gpt55-codex-repair15-v2",
+    "digest": "sha256:749b62d924f7fc575ea6729acf0257b13261c54ed0f98d2f76fa753f81e442f1",
+    "pushed_at": "2026-05-06T20:08:03Z"
+  },
+  "commands": {
+    "launch": "AZURE_OPENAI_BASE_URL=https://amuly-mh65e9uu-eastus2.cognitiveservices.azure.com/openai/v1 AZURE_OPENAI_DEPLOYMENT=gpt-5.5 RGP_CODEX_FULL_AUTO=true RGP_CODEX_APPROVAL_POLICY=never RGP_CODEX_SANDBOX=workspace-write ./scripts/deploy_parallel_benchmark.sh --benchmark swebench_verified --manifest manifests/repair_slice_15.jsonl --conditions graph_pack --run-name 20260507_swebench_verified_codex_cli_gpt55_repair15_v2 --container-prefix gpt55-codex-repair15-v2 --model-backend codex_cli --model-name gpt-5.5 --image-tag gpt55-codex-repair15-v2 --tasks-per-container 1 --max-concurrent 5",
+    "collect": "./scripts/collect_benchmark_results.sh 20260507_swebench_verified_codex_cli_gpt55_repair15_v2",
+    "cleanup": "az container list -g rg-repo-graph-pack-benchmark --query \"[?starts_with(name, 'gpt55-codex-repair15-v2-')].name\" -o tsv | xargs -r -I{} az container delete -g rg-repo-graph-pack-benchmark -n {} --yes --output none"
+  },
+  "artifacts": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_repair15_v2/raw/graph_pack/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair15_v2/",
+    "run_data_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair15_v2.md",
+    "run_data_summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair15_v2.json"
+  },
+  "pass1_contract": {
+    "attempts_per_task": 1,
+    "rerank_multiple_patches": false,
+    "manual_patch_selection": false,
+    "task_specific_intervention_after_failure": false,
+    "resolver": "official harness resolved/unresolved",
+    "metric": "resolved / 15 with confidence interval"
+  },
+  "gate": {
+    "all_15_eval_bundles": null,
+    "infrastructure_failures": null,
+    "pass1_computed": null,
+    "confidence_interval_reported": null,
+    "unresolved_failure_categories": null,
+    "manual_intervention": false,
+    "decision": "pending"
+  },
+  "collection": {
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair15_v2",
+    "report": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair15_v2/reports/benchmark_report.md",
+    "summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair15_v2.json",
+    "gate_decision": "fail_infrastructure"
+  }
+}

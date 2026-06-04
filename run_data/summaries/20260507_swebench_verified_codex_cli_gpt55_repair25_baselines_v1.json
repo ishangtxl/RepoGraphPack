@@ -1,0 +1,105 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1",
+  "status": "collected",
+  "benchmark": "swebench_verified",
+  "conditions": [
+    "bm25_flat",
+    "hybrid_flat",
+    "graph_pack_no_call"
+  ],
+  "comparison_conditions": [
+    "bm25_flat",
+    "hybrid_flat",
+    "graph_pack_no_call",
+    "graph_pack"
+  ],
+  "model_backend": "codex_cli",
+  "provider": "Azure OpenAI",
+  "model_name": "gpt-5.5",
+  "task_count": 25,
+  "source_manifest_sha256": "28b0b9fd14f7fb6ee30a04da17946c30b7315f908b27de98929105bacd7f1bed",
+  "image_digest": "sha256:ce5f00f70eceb3188b97817de53b77ee6819a05104c1387e69ffe31c497d1400",
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+  "metrics": {
+    "bm25_flat": {
+      "valid_tasks": 25,
+      "expected_tasks": 25,
+      "missing_tasks": [],
+      "resolved": 22,
+      "pass1": 0.88,
+      "pass1_ci95_low": 0.7004420607907267,
+      "pass1_ci95_high": 0.9583318284955964,
+      "patch_nonempty": 25,
+      "patch_applied": 25,
+      "tests_recorded": 25,
+      "telemetry_saved": 25,
+      "eval_bundle_saved": 25,
+      "avg_input_tokens": 336080.12,
+      "avg_output_tokens": 3220.64,
+      "avg_injected_tokens_est": 870.84,
+      "failure_categories": {
+        "resolved": 22,
+        "python_version_compatibility_failure": 1,
+        "test_failure_after_valid_env": 2
+      }
+    },
+    "hybrid_flat": {
+      "valid_tasks": 25,
+      "expected_tasks": 25,
+      "missing_tasks": [],
+      "resolved": 22,
+      "pass1": 0.88,
+      "pass1_ci95_low": 0.7004420607907267,
+      "pass1_ci95_high": 0.9583318284955964,
+      "patch_nonempty": 25,
+      "patch_applied": 25,
+      "tests_recorded": 25,
+      "telemetry_saved": 25,
+      "eval_bundle_saved": 25,
+      "avg_input_tokens": 351144.96,
+      "avg_output_tokens": 3445.64,
+      "avg_injected_tokens_est": 872.84,
+      "failure_categories": {
+        "resolved": 22,
+        "python_version_compatibility_failure": 1,
+        "test_failure_after_valid_env": 2
+      }
+    },
+    "graph_pack_no_call": {
+      "valid_tasks": 25,
+      "expected_tasks": 25,
+      "missing_tasks": [],
+      "resolved": 23,
+      "pass1": 0.92,
+      "pass1_ci95_low": 0.7503389104960468,
+      "pass1_ci95_high": 0.9777795987151524,
+      "patch_nonempty": 25,
+      "patch_applied": 25,
+      "tests_recorded": 25,
+      "telemetry_saved": 25,
+      "eval_bundle_saved": 25,
+      "avg_input_tokens": 324211.52,
+      "avg_output_tokens": 3112.28,
+      "avg_injected_tokens_est": 2136.4,
+      "failure_categories": {
+        "resolved": 23,
+        "python_version_compatibility_failure": 1,
+        "test_failure_after_valid_env": 1
+      }
+    }
+  },
+  "gate_decision": "pass_baseline_run_validity",
+  "artifact_locations": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1/raw/<condition>/group_<id>/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1/",
+    "run_data_summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1.json",
+    "run_data_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1.md",
+    "paired_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair25_paired_comparison.md",
+    "benchmark_report": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair25_baselines_v1/reports/benchmark_report.md"
+  },
+  "launched_at": "2026-05-07T02:14:33Z",
+  "azure_container_prefix": "gpt55-codex-repair25-base-v1",
+  "collected_at": "2026-05-07T02:40:27Z",
+  "paired_gate_decision": "pass_paired_baseline_validity"
+}

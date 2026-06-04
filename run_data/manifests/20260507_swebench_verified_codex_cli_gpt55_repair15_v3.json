@@ -1,0 +1,181 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair15_v3",
+  "status": "collected",
+  "purpose": "15-task SWE-bench Verified Codex CLI GPT-5.5 repair stability gate rerun after broad test-command and Astropy env fixes.",
+  "benchmark": "swebench_verified",
+  "condition": "graph_pack",
+  "runner_backend": "codex_cli",
+  "provider": "Azure OpenAI",
+  "model": "gpt-5.5",
+  "azure_deployment": "gpt-5.5",
+  "image": "registry.example.com/repo-graph-pack-benchmark:gpt55-codex-repair15-v3",
+  "image_tag": "gpt55-codex-repair15-v3",
+  "image_digest": "sha256:5425646563b94bd46ec2effb720738a70ba8e7add85b4bc95e9fc22815837176",
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog_path": "model-catalogs/gpt-5.5-400k.json",
+  "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+  "source_manifest": "manifests/repair_slice_15.jsonl",
+  "source_manifest_sha256": "a1457a9853c39dd36f0346d2b43face9b13c60bf74b1a09b43bf3ffeee3d9eb7",
+  "task_count": 15,
+  "task_ids": [
+    "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+    "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+    "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+    "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+    "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+    "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+    "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+    "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+    "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a"
+  ],
+  "tasks": [
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+      "repo": "pydata/xarray",
+      "base_commit": "851dadeb0338403e5021c3fbe80cbc9127ee672d",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_computation.py::test_where_attrs"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "1c8668b0a021832386470ddf740d834e02c66f69",
+      "test_commands": [
+        "python3 -m pytest sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_fit_predict_n_init sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_fit_predict_n_init"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+      "repo": "django/django",
+      "base_commit": "e972620ada4f9ed7bc57f28e133e85c85b0a7b20",
+      "test_commands": [
+        "python3 -m pytest tests/queries/test_bulk_update.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "ac2b7599d212af7d04649959ce6926c63c3133fa",
+      "test_commands": [
+        "python3 -m pytest tests/test_ext_inheritance_diagram.py::test_inheritance_diagram_svg_html"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+      "repo": "django/django",
+      "base_commit": "d01709aae21de9cd2565b9c52f32732ea28a2d98",
+      "test_commands": [
+        "python3 -m pytest tests/utils_tests/test_datastructures.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+      "repo": "astropy/astropy",
+      "base_commit": "80c3854a5f4f4a6ab86c03d9db7854767fcd83c1",
+      "test_commands": [
+        "python3 -m pytest astropy/io/fits/tests/test_header.py::TestHeaderFunctions::test_long_string_value_with_quotes"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+      "repo": "django/django",
+      "base_commit": "884b4c27f506b3c29d58509fc83a35c30ea10d94",
+      "test_commands": [
+        "python3 -m pytest tests/custom_lookups/tests.py tests/model_fields/test_jsonfield.py tests/schema/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+      "repo": "pydata/xarray",
+      "base_commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_weighted.py::test_weighted_sum_of_weights_bool xarray/tests/test_weighted.py::test_weighted_mean_bool"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+      "repo": "astropy/astropy",
+      "base_commit": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+      "test_commands": [
+        "python3 -m pytest astropy/nddata/mixins/tests/test_ndarithmetic.py::test_nddata_bitmask_arithmetic"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+      "repo": "pydata/xarray",
+      "base_commit": "37522e991a32ee3c0ad1a5ff8afe8e3eb1885550",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_coding.py::test_decode_signed_from_unsigned[1] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[2] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[4] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[8]"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+      "repo": "django/django",
+      "base_commit": "69331bb851c34f05bc77e9fc24020fe6908b9cd5",
+      "test_commands": [
+        "python3 -m pytest tests/template_tests/templatetags/inclusion.py tests/template_tests/test_custom.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a2a1b0a11b993fe5f8fab64b6161e99243a6393c",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_category.py::test_no_deprecation_on_empty_data"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+      "repo": "pallets/flask",
+      "base_commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "test_commands": [
+        "python3 -m pytest tests/test_blueprints.py::test_empty_name_not_allowed"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+      "repo": "sympy/sympy",
+      "base_commit": "fdc707f73a65a429935c01532cd3970d3355eab6",
+      "test_commands": []
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "4b452338f914d4f6b54704222d70ae8a746e3db5",
+      "test_commands": [
+        "python3 -m pytest tests/test_domain_py.py::test_info_field_list_var"
+      ]
+    }
+  ],
+  "codex_settings": {
+    "RGP_CODEX_FULL_AUTO": "true",
+    "RGP_CODEX_APPROVAL_POLICY": "never",
+    "RGP_CODEX_SANDBOX": "workspace-write"
+  },
+  "launch_command": "AZURE_OPENAI_BASE_URL=\"https://amuly-mh65e9uu-eastus2.cognitiveservices.azure.com/openai/v1\" \\\nAZURE_OPENAI_DEPLOYMENT=\"gpt-5.5\" \\\nRGP_CODEX_FULL_AUTO=true \\\nRGP_CODEX_APPROVAL_POLICY=never \\\nRGP_CODEX_SANDBOX=workspace-write \\\n./scripts/deploy_parallel_benchmark.sh \\\n  --benchmark swebench_verified \\\n  --manifest manifests/repair_slice_15.jsonl \\\n  --conditions graph_pack \\\n  --run-name 20260507_swebench_verified_codex_cli_gpt55_repair15_v3 \\\n  --container-prefix gpt55-codex-repair15-v3 \\\n  --model-backend codex_cli \\\n  --model-name gpt-5.5 \\\n  --image-tag gpt55-codex-repair15-v3 \\\n  --tasks-per-container 1 \\\n  --max-concurrent 5",
+  "manual_intervention_after_failure": false,
+  "gate": {
+    "type": "stability",
+    "pass_conditions": [
+      "all 15 tasks produce valid evaluation bundles",
+      "no infrastructure failures",
+      "Pass@1 computed as resolved / 15",
+      "Wilson 95% CI reported",
+      "unresolved tasks have failure categories",
+      "no manual task-specific intervention after seeing failures"
+    ]
+  },
+  "collection": {
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair15_v3",
+    "report": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair15_v3/reports/benchmark_report.md",
+    "summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair15_v3.json",
+    "gate_decision": "fail_infrastructure"
+  }
+}

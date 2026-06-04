@@ -1,0 +1,12 @@
+{
+  "aggregate": {
+    "num_total": 262,
+    "num_valid": 0
+  },
+  "condition": "no_retrieval",
+  "official_errors": {
+    "no_context_extracted": 262
+  },
+  "official_total": 262,
+  "official_valid": 0
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="540" viewBox="0 0 930 540" role="img">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111827; }
+    .title { font-size: 18px; font-weight: 700; }
+    .label { font-size: 12px; }
+    .small { font-size: 11px; fill: #374151; }
+    .axis { stroke: #374151; stroke-width: 1; }
+    .grid { stroke: #E5E7EB; stroke-width: 1; }
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+<text x="90" y="34" class="title">Repair Success vs Average Input Tokens</text>
+<line x1="123.3" y1="70" x2="123.3" y2="420" class="grid"/>
+<text x="123.3" y="444" class="small" text-anchor="middle">100k</text>
+<line x1="290.0" y1="70" x2="290.0" y2="420" class="grid"/>
+<text x="290.0" y="444" class="small" text-anchor="middle">150k</text>
+<line x1="456.7" y1="70" x2="456.7" y2="420" class="grid"/>
+<text x="456.7" y="444" class="small" text-anchor="middle">200k</text>
+<line x1="623.3" y1="70" x2="623.3" y2="420" class="grid"/>
+<text x="623.3" y="444" class="small" text-anchor="middle">250k</text>
+<line x1="790.0" y1="70" x2="790.0" y2="420" class="grid"/>
+<text x="790.0" y="444" class="small" text-anchor="middle">300k</text>
+<line x1="90" y1="401.6" x2="890" y2="401.6" class="grid"/>
+<text x="80" y="405.6" class="small" text-anchor="end">0.50</text>
+<line x1="90" y1="309.5" x2="890" y2="309.5" class="grid"/>
+<text x="80" y="313.5" class="small" text-anchor="end">0.60</text>
+<line x1="90" y1="217.4" x2="890" y2="217.4" class="grid"/>
+<text x="80" y="221.4" class="small" text-anchor="end">0.70</text>
+<line x1="90" y1="125.3" x2="890" y2="125.3" class="grid"/>
+<text x="80" y="129.3" class="small" text-anchor="end">0.80</text>
+<line x1="90" y1="420" x2="890" y2="420" class="axis"/>
+<line x1="90" y1="70" x2="90" y2="420" class="axis"/>
+<circle cx="196.8" cy="346.3" r="9" fill="#6B7280"/>
+<text x="208.8" y="334.3" class="label">BM25 flat (56/100)</text>
+<circle cx="213.4" cy="373.9" r="9" fill="#9CA3AF"/>
+<text x="225.4" y="389.9" class="label">Hybrid flat (53/100)</text>
+<polygon points="643.1,188.9 653.1,198.9 643.1,208.9 633.1,198.9" fill="#374151"/>
+<text x="493.1" y="186.9" class="label">BM25 equal budget (72/100)</text>
+<polygon points="651.5,161.3 661.5,171.3 651.5,181.3 641.5,171.3" fill="#4B5563"/>
+<text x="496.5" y="189.3" class="label">Hybrid equal budget (75/100)</text>
+<circle cx="798.2" cy="143.7" r="9" fill="#2E7D74"/>
+<text x="653.2" y="161.7" class="label">GraphPack no-call (78/100)</text>
+<circle cx="749.4" cy="116.1" r="9" fill="#1F4E79"/>
+<text x="761.4" y="106.1" class="label">GraphPack (81/100)</text>
+<text x="490.0" y="480" class="label" text-anchor="middle">Average input tokens</text>
+<text x="22" y="245.0" class="label" text-anchor="middle" transform="rotate(-90 22 245.0)">Pass@1</text>
+<circle cx="90" cy="510" r="7" fill="#6B7280"/><text x="104" y="514" class="small">Original paired condition</text>
+<polygon points="300,503 307,510 300,517 293,510" fill="#374151"/><text x="315" y="514" class="small">Equal-budget flat control</text>
+</svg>

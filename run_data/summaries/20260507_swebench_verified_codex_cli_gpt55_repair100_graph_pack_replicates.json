@@ -1,0 +1,359 @@
+{
+  "aggregate_replicate_statistics": {
+    "max_resolved": 91,
+    "mean_pass1": 0.8966666666666667,
+    "mean_resolved": 89.66666666666667,
+    "min_resolved": 88,
+    "pass1_values": [
+      0.91,
+      0.9,
+      0.88
+    ],
+    "range_resolved": 3,
+    "resolved_counts": [
+      91,
+      90,
+      88
+    ],
+    "std_pass1_sample": 0.01527525231651948,
+    "std_resolved_sample": 1.5275252316519468
+  },
+  "baseline_comparison": {
+    "mechanism_to_replicate_flips": {
+      "replicate_v1": {
+        "mechanism_0_to_rep_1": 0,
+        "mechanism_1_to_rep_0": 0
+      },
+      "replicate_v2": {
+        "mechanism_0_to_rep_1": 1,
+        "mechanism_1_to_rep_0": 2
+      },
+      "replicate_v3": {
+        "mechanism_0_to_rep_1": 1,
+        "mechanism_1_to_rep_0": 4
+      }
+    },
+    "mechanism_v1_graph_pack_resolved": 91,
+    "paired_to_replicate_flips": {
+      "replicate_v1": {
+        "paired_0_to_rep_1": 10,
+        "paired_1_to_rep_0": 0
+      },
+      "replicate_v2": {
+        "paired_0_to_rep_1": 10,
+        "paired_1_to_rep_0": 1
+      },
+      "replicate_v3": {
+        "paired_0_to_rep_1": 10,
+        "paired_1_to_rep_0": 3
+      }
+    },
+    "paired_v1_graph_pack_resolved": 81
+  },
+  "benchmark": "swebench_verified",
+  "condition": "graph_pack",
+  "created_at": "2026-05-07T13:14:33Z",
+  "frozen_image": {
+    "image_digest": "sha256:ce5f00f70eceb3188b97817de53b77ee6819a05104c1387e69ffe31c497d1400",
+    "image_tag": "gpt55-codex-repair25-v2"
+  },
+  "interpretation": {
+    "main_result_policy": "Keep 81/100 as the main paired comparison result unless flat baselines are rerun under the same replicate protocol.",
+    "replicate_policy": "Report graph_pack replicate mean/std in a reproducibility appendix.",
+    "swing_assessment": "The 91/90/88 frozen-image replicates show that the earlier 91/100 rerun is reproducible under the paired image too. The 81 -> 91 swing is therefore better explained by Codex/agent nondeterminism or transient runtime behavior than by the mechanism-image code drift alone."
+  },
+  "missing_by_run": {
+    "mechanism_v1": [],
+    "paired_v1": [],
+    "replicate_v1": [],
+    "replicate_v2": [],
+    "replicate_v3": []
+  },
+  "model": "gpt-5.5",
+  "model_backend": "codex_cli",
+  "provider": "Azure OpenAI",
+  "replicate_metrics": {
+    "replicate_v1": {
+      "avg_injected_tokens_est": 1990.15,
+      "avg_input_tokens": 348359.56,
+      "avg_output_tokens": 3208.49,
+      "codex_return_codes": {
+        "0": 98,
+        "1": 2
+      },
+      "context_reports_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 9,
+      "failure_categories": {
+        "repair_env_failure": 1,
+        "resolved": 91,
+        "test_dependency_failure": 1,
+        "test_failure_after_valid_env": 7
+      },
+      "metadata": {
+        "group0_metadata": {
+          "benchmark": "swebench_verified",
+          "condition": "graph_pack",
+          "condition_label": "graph_pack",
+          "disable_call_expansion": "false",
+          "exit_code": 0,
+          "finished_at": "2026-05-07T12:35:28Z",
+          "git_commit": "e4e4a0626ef9f212095e08d5d44095257b171bce",
+          "group_id": "0",
+          "manifest": "manifests/contextbench_verified_python.jsonl",
+          "manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+          "max_turns": "20",
+          "model": "gpt-5.5",
+          "model_backend": "codex_cli",
+          "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v1",
+          "started_at": "2026-05-07T11:52:34Z",
+          "task_count": 5
+        },
+        "run_config": {
+          "benchmark": "swebench_verified",
+          "conditions": "graph_pack",
+          "container_count": 20,
+          "container_prefix": "gpt55-codex-gp-rep1",
+          "date": "2026-05-07T11:50:55Z",
+          "file_share": "benchmark-results",
+          "git_branch": "graph-pack-v3-ablation",
+          "git_commit": "e4e4a0626ef9f212095e08d5d44095257b171bce",
+          "image_name": "repo-graph-pack-benchmark",
+          "image_tag": "gpt55-codex-repair25-v2",
+          "manifest": "manifests/contextbench_verified_python.jsonl",
+          "manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+          "max_concurrent": 10,
+          "max_turns": 20,
+          "model": "gpt-5.5",
+          "model_backend": "codex_cli",
+          "prepare_repair_env": "true",
+          "resource_group": "rg-repo-graph-pack-benchmark",
+          "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v1",
+          "storage_account": "strepographpack",
+          "tasks_per_container": 5,
+          "total_tasks": 100
+        }
+      },
+      "pass1": 0.91,
+      "pass1_ci95_high": 0.9519274599974349,
+      "pass1_ci95_low": 0.8377378714728368,
+      "patch_applied": 100,
+      "patch_nonempty": 100,
+      "raw_artifact_counts": {
+        "evaluation_bundles_tar_gz": 20,
+        "extracted_context_reports": 100,
+        "extracted_evaluation_bundles": 100,
+        "metadata_json": 20,
+        "metrics_jsonl": 20,
+        "summary_json": 20,
+        "telemetry_jsonl_gz": 20
+      },
+      "resolved": 91,
+      "resolved_per_1m_injected_tokens_est": 457.2519659322162,
+      "resolved_per_1m_input_tokens": 2.6122435106991175,
+      "resolved_per_1m_total_io_tokens": 2.588403582179894,
+      "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v1",
+      "telemetry_saved": 100,
+      "tests_passed": 91,
+      "tests_recorded": 100,
+      "valid_tasks": 100
+    },
+    "replicate_v2": {
+      "avg_injected_tokens_est": 1990.13,
+      "avg_input_tokens": 381683.47,
+      "avg_output_tokens": 3331.15,
+      "codex_return_codes": {
+        "0": 98,
+        "1": 2
+      },
+      "context_reports_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 10,
+      "failure_categories": {
+        "repair_env_failure": 1,
+        "resolved": 90,
+        "test_dependency_failure": 1,
+        "test_failure_after_valid_env": 8
+      },
+      "metadata": {
+        "group0_metadata": {
+          "benchmark": "swebench_verified",
+          "condition": "graph_pack",
+          "condition_label": "graph_pack",
+          "disable_call_expansion": "false",
+          "exit_code": 0,
+          "finished_at": "2026-05-07T12:13:37Z",
+          "git_commit": "e4e4a0626ef9f212095e08d5d44095257b171bce",
+          "group_id": "0",
+          "manifest": "manifests/contextbench_verified_python.jsonl",
+          "manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+          "max_turns": "20",
+          "model": "gpt-5.5",
+          "model_backend": "codex_cli",
+          "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v2",
+          "started_at": "2026-05-07T11:52:23Z",
+          "task_count": 5
+        },
+        "run_config": {
+          "benchmark": "swebench_verified",
+          "conditions": "graph_pack",
+          "container_count": 20,
+          "container_prefix": "gpt55-codex-gp-rep2",
+          "date": "2026-05-07T11:52:00Z",
+          "file_share": "benchmark-results",
+          "git_branch": "graph-pack-v3-ablation",
+          "git_commit": "e4e4a0626ef9f212095e08d5d44095257b171bce",
+          "image_name": "repo-graph-pack-benchmark",
+          "image_tag": "gpt55-codex-repair25-v2",
+          "manifest": "manifests/contextbench_verified_python.jsonl",
+          "manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+          "max_concurrent": 10,
+          "max_turns": 20,
+          "model": "gpt-5.5",
+          "model_backend": "codex_cli",
+          "prepare_repair_env": "true",
+          "resource_group": "rg-repo-graph-pack-benchmark",
+          "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v2",
+          "storage_account": "strepographpack",
+          "tasks_per_container": 5,
+          "total_tasks": 100
+        }
+      },
+      "pass1": 0.9,
+      "pass1_ci95_high": 0.9447708629393249,
+      "pass1_ci95_low": 0.8256343384950866,
+      "patch_applied": 100,
+      "patch_nonempty": 100,
+      "raw_artifact_counts": {
+        "evaluation_bundles_tar_gz": 20,
+        "extracted_context_reports": 100,
+        "extracted_evaluation_bundles": 100,
+        "metadata_json": 20,
+        "metrics_jsonl": 20,
+        "summary_json": 20,
+        "telemetry_jsonl_gz": 20
+      },
+      "resolved": 90,
+      "resolved_per_1m_injected_tokens_est": 452.23176375412663,
+      "resolved_per_1m_input_tokens": 2.3579747899483308,
+      "resolved_per_1m_total_io_tokens": 2.3375735705828524,
+      "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v2",
+      "telemetry_saved": 100,
+      "tests_passed": 90,
+      "tests_recorded": 100,
+      "valid_tasks": 100
+    },
+    "replicate_v3": {
+      "avg_injected_tokens_est": 1990.16,
+      "avg_input_tokens": 359981.46,
+      "avg_output_tokens": 3217.67,
+      "codex_return_codes": {
+        "0": 96,
+        "1": 4
+      },
+      "context_reports_saved": 100,
+      "eval_bundle_saved": 100,
+      "failed_test_tasks": 12,
+      "failure_categories": {
+        "patch_apply_failure": 2,
+        "repair_env_failure": 1,
+        "resolved": 88,
+        "test_dependency_failure": 1,
+        "test_failure_after_valid_env": 8
+      },
+      "metadata": {
+        "group0_metadata": {
+          "benchmark": "swebench_verified",
+          "condition": "graph_pack",
+          "condition_label": "graph_pack",
+          "disable_call_expansion": "false",
+          "exit_code": 0,
+          "finished_at": "2026-05-07T12:23:17Z",
+          "git_commit": "e4e4a0626ef9f212095e08d5d44095257b171bce",
+          "group_id": "0",
+          "manifest": "manifests/contextbench_verified_python.jsonl",
+          "manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+          "max_turns": "20",
+          "model": "gpt-5.5",
+          "model_backend": "codex_cli",
+          "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v3",
+          "started_at": "2026-05-07T11:53:51Z",
+          "task_count": 5
+        },
+        "run_config": {
+          "benchmark": "swebench_verified",
+          "conditions": "graph_pack",
+          "container_count": 20,
+          "container_prefix": "gpt55-codex-gp-rep3",
+          "date": "2026-05-07T11:53:30Z",
+          "file_share": "benchmark-results",
+          "git_branch": "graph-pack-v3-ablation",
+          "git_commit": "e4e4a0626ef9f212095e08d5d44095257b171bce",
+          "image_name": "repo-graph-pack-benchmark",
+          "image_tag": "gpt55-codex-repair25-v2",
+          "manifest": "manifests/contextbench_verified_python.jsonl",
+          "manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+          "max_concurrent": 10,
+          "max_turns": 20,
+          "model": "gpt-5.5",
+          "model_backend": "codex_cli",
+          "prepare_repair_env": "true",
+          "resource_group": "rg-repo-graph-pack-benchmark",
+          "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v3",
+          "storage_account": "strepographpack",
+          "tasks_per_container": 5,
+          "total_tasks": 100
+        }
+      },
+      "pass1": 0.88,
+      "pass1_ci95_high": 0.930005935629805,
+      "pass1_ci95_low": 0.8018790057328857,
+      "patch_applied": 98,
+      "patch_nonempty": 100,
+      "raw_artifact_counts": {
+        "evaluation_bundles_tar_gz": 20,
+        "extracted_context_reports": 100,
+        "extracted_evaluation_bundles": 100,
+        "metadata_json": 20,
+        "metrics_jsonl": 20,
+        "summary_json": 20,
+        "telemetry_jsonl_gz": 20
+      },
+      "resolved": 88,
+      "resolved_per_1m_injected_tokens_est": 442.1755034771074,
+      "resolved_per_1m_input_tokens": 2.444570339816945,
+      "resolved_per_1m_total_io_tokens": 2.4229132927713786,
+      "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v3",
+      "telemetry_saved": 100,
+      "tests_passed": 88,
+      "tests_recorded": 100,
+      "valid_tasks": 100
+    }
+  },
+  "replicate_runs": {
+    "replicate_v1": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v1",
+    "replicate_v2": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v2",
+    "replicate_v3": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicate_v3"
+  },
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_graph_pack_replicates",
+  "stability": {
+    "audit_flip_task_count": 10,
+    "unstable_overlap_with_audit_flips": [
+      "SWE-Bench-Verified__python__maintenance__bugfix__986c9e85",
+      "SWE-Bench-Verified__python__maintenance__bugfix__deb49033"
+    ],
+    "unstable_overlap_with_audit_flips_count": 2,
+    "unstable_task_count": 7,
+    "unstable_tasks": [
+      "SWE-Bench-Verified__python__maintenance__bugfix__deb49033",
+      "SWE-Bench-Verified__python__maintenance__bugfix__2d5d4dcd",
+      "SWE-Bench-Verified__python__maintenance__bugfix__986c9e85",
+      "SWE-Bench-Verified__python__maintenance__bugfix__ee10f0e4",
+      "SWE-Bench-Verified__python__maintenance__bugfix__227490c2",
+      "SWE-Bench-Verified__python__maintenance__bugfix__a5ec0eec",
+      "SWE-Bench-Verified__python__maintenance__bugfix__8f9e4358"
+    ]
+  },
+  "task_count": 100,
+  "task_ids_file": "run_data/manifests/20260507_swebench_verified_codex_cli_gpt55_repair100_task_ids.txt"
+}

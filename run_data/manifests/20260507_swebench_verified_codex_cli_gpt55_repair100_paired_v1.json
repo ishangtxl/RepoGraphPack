@@ -1,0 +1,960 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1",
+  "created_at": "2026-05-07T03:34:17Z",
+  "purpose": "paired 100-task Pass@1 benchmark across flat and graph conditions",
+  "benchmark": "swebench_verified",
+  "source_manifest": "manifests/contextbench_verified_python.jsonl",
+  "source_manifest_sha256": "b49c7af6c4c1af2343b274e45c76bc2ef9c876fc545da90bf55982f118958a78",
+  "task_ids_file": "manifests/repair_slice_100_task_ids.txt",
+  "task_ids_file_sha256": "4f3c3dc480b987ab692d1b0a4081208f6d380acabc734e5ee35f39d87d282591",
+  "frozen_manifest": "manifests/repair_slice_100.jsonl",
+  "frozen_manifest_sha256": "c944c07854000e5407be1431af060b3b3deaf6e20b7888cb57c078d1f52bf912",
+  "selection_rule": "include all 25 repair_slice_25 tasks first, then fill with earliest remaining tasks from contextbench_verified_python.jsonl until 100 total",
+  "task_count": 100,
+  "task_ids": [
+    "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+    "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+    "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+    "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+    "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+    "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+    "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+    "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+    "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__deb49033",
+    "SWE-Bench-Verified__python__maintenance__bugfix__71f348da",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1d90db61",
+    "SWE-Bench-Verified__python__maintenance__bugfix__e5a3bf2a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__93721db4",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1a760e52",
+    "SWE-Bench-Verified__python__maintenance__bugfix__55a3ef80",
+    "SWE-Bench-Verified__python__maintenance__bugfix__9a05fe0c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2d5d4dcd",
+    "SWE-Bench-Verified__python__maintenance__bugfix__12d848d7",
+    "SWE-Bench-Verified__python__maintenance__bugfix__7489fdd8",
+    "SWE-Bench-Verified__python__maintenance__bugfix__80c9776a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__607f6b9e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__6f3e4cd9",
+    "SWE-Bench-Verified__python__maintenance__bugfix__e97ac668",
+    "SWE-Bench-Verified__python__maintenance__bugfix__3e44d93a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__409b7811",
+    "SWE-Bench-Verified__python__maintenance__bugfix__bdde6d9c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__81f2c925",
+    "SWE-Bench-Verified__python__maintenance__bugfix__dc72c033",
+    "SWE-Bench-Verified__python__maintenance__bugfix__986c9e85",
+    "SWE-Bench-Verified__python__maintenance__bugfix__497deb6f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__16c72e4c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__61a7a81e",
+    "SWE-Bench-Verified__python__maintenance__bugfix__90f381a2",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2c34be8a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__5555e84c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__4d207ce8",
+    "SWE-Bench-Verified__python__maintenance__bugfix__05a89a66",
+    "SWE-Bench-Verified__python__maintenance__bugfix__84effcbc",
+    "SWE-Bench-Verified__python__maintenance__bugfix__abfdb2c5",
+    "SWE-Bench-Verified__python__maintenance__bugfix__5c82134f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1ae3c3bd",
+    "SWE-Bench-Verified__python__maintenance__bugfix__f8da42bc",
+    "SWE-Bench-Verified__python__maintenance__bugfix__ee10f0e4",
+    "SWE-Bench-Verified__python__maintenance__bugfix__d2a786e2",
+    "SWE-Bench-Verified__python__maintenance__bugfix__768d44e5",
+    "SWE-Bench-Verified__python__maintenance__bugfix__c923cfa8",
+    "SWE-Bench-Verified__python__maintenance__bugfix__c4c8d376",
+    "SWE-Bench-Verified__python__maintenance__bugfix__45db86cf",
+    "SWE-Bench-Verified__python__maintenance__bugfix__227490c2",
+    "SWE-Bench-Verified__python__maintenance__bugfix__a7a5e8ed",
+    "SWE-Bench-Verified__python__maintenance__bugfix__01527b89",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1ad7449c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__ac705f35",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1c5aa714",
+    "SWE-Bench-Verified__python__maintenance__bugfix__31d4fe9d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__0006beec",
+    "SWE-Bench-Verified__python__maintenance__bugfix__c20c3c4f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__994d041f",
+    "SWE-Bench-Verified__python__maintenance__bugfix__a5ec0eec",
+    "SWE-Bench-Verified__python__maintenance__bugfix__b10492be",
+    "SWE-Bench-Verified__python__maintenance__bugfix__d105d187",
+    "SWE-Bench-Verified__python__maintenance__bugfix__0b74a2c7",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2e3d6eae",
+    "SWE-Bench-Verified__python__maintenance__bugfix__c9656d7a",
+    "SWE-Bench-Verified__python__maintenance__bugfix__fb07ed8b",
+    "SWE-Bench-Verified__python__maintenance__bugfix__6809df19",
+    "SWE-Bench-Verified__python__maintenance__bugfix__f667fa43",
+    "SWE-Bench-Verified__python__maintenance__bugfix__f3695f8d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__fd8123b1",
+    "SWE-Bench-Verified__python__maintenance__bugfix__5c1509d5",
+    "SWE-Bench-Verified__python__maintenance__bugfix__4e7b7c81",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2ab7d0fc",
+    "SWE-Bench-Verified__python__maintenance__bugfix__60bc9e86",
+    "SWE-Bench-Verified__python__maintenance__bugfix__2ccbdc72",
+    "SWE-Bench-Verified__python__maintenance__bugfix__183a2a5b",
+    "SWE-Bench-Verified__python__maintenance__bugfix__3f745086",
+    "SWE-Bench-Verified__python__maintenance__bugfix__afcc47be",
+    "SWE-Bench-Verified__python__maintenance__bugfix__ebf021d0",
+    "SWE-Bench-Verified__python__maintenance__bugfix__4fb8fc10",
+    "SWE-Bench-Verified__python__maintenance__bugfix__8f9e4358",
+    "SWE-Bench-Verified__python__maintenance__bugfix__1efc2b51",
+    "SWE-Bench-Verified__python__maintenance__bugfix__6cf8c11d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__914c325d",
+    "SWE-Bench-Verified__python__maintenance__bugfix__cecff61c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__60b000ec",
+    "SWE-Bench-Verified__python__maintenance__bugfix__e2250ebc",
+    "SWE-Bench-Verified__python__maintenance__bugfix__4b691a35",
+    "SWE-Bench-Verified__python__maintenance__bugfix__02b5862c",
+    "SWE-Bench-Verified__python__maintenance__bugfix__bebfd692",
+    "SWE-Bench-Verified__python__maintenance__bugfix__5d44a351",
+    "SWE-Bench-Verified__python__maintenance__bugfix__34e61891",
+    "SWE-Bench-Verified__python__maintenance__bugfix__35f76ab1",
+    "SWE-Bench-Verified__python__maintenance__bugfix__9c470c46"
+  ],
+  "tasks": [
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+      "repo": "pydata/xarray",
+      "base_commit": "851dadeb0338403e5021c3fbe80cbc9127ee672d",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_computation.py::test_where_attrs"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "1c8668b0a021832386470ddf740d834e02c66f69",
+      "test_commands": [
+        "python3 -m pytest sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_fit_predict_n_init sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_fit_predict_n_init"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+      "repo": "django/django",
+      "base_commit": "e972620ada4f9ed7bc57f28e133e85c85b0a7b20",
+      "test_commands": [
+        "python3 -m pytest tests/queries/test_bulk_update.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "ac2b7599d212af7d04649959ce6926c63c3133fa",
+      "test_commands": [
+        "python3 -m pytest tests/test_ext_inheritance_diagram.py::test_inheritance_diagram_svg_html"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+      "repo": "django/django",
+      "base_commit": "d01709aae21de9cd2565b9c52f32732ea28a2d98",
+      "test_commands": [
+        "python3 -m pytest tests/utils_tests/test_datastructures.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+      "repo": "astropy/astropy",
+      "base_commit": "80c3854a5f4f4a6ab86c03d9db7854767fcd83c1",
+      "test_commands": [
+        "python3 -m pytest astropy/io/fits/tests/test_header.py::TestHeaderFunctions::test_long_string_value_with_quotes"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+      "repo": "django/django",
+      "base_commit": "884b4c27f506b3c29d58509fc83a35c30ea10d94",
+      "test_commands": [
+        "python3 -m pytest tests/custom_lookups/tests.py tests/model_fields/test_jsonfield.py tests/schema/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+      "repo": "pydata/xarray",
+      "base_commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_weighted.py::test_weighted_sum_of_weights_bool xarray/tests/test_weighted.py::test_weighted_mean_bool"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+      "repo": "astropy/astropy",
+      "base_commit": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+      "test_commands": [
+        "python3 -m pytest astropy/nddata/mixins/tests/test_ndarithmetic.py::test_nddata_bitmask_arithmetic"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+      "repo": "pydata/xarray",
+      "base_commit": "37522e991a32ee3c0ad1a5ff8afe8e3eb1885550",
+      "test_commands": [
+        "python3 -m pytest xarray/tests/test_coding.py::test_decode_signed_from_unsigned[1] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[2] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[4] xarray/tests/test_coding.py::test_decode_signed_from_unsigned[8]"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+      "repo": "django/django",
+      "base_commit": "69331bb851c34f05bc77e9fc24020fe6908b9cd5",
+      "test_commands": [
+        "python3 -m pytest tests/template_tests/templatetags/inclusion.py tests/template_tests/test_custom.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a2a1b0a11b993fe5f8fab64b6161e99243a6393c",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_category.py::test_no_deprecation_on_empty_data"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+      "repo": "pallets/flask",
+      "base_commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "test_commands": [
+        "python3 -m pytest tests/test_blueprints.py::test_empty_name_not_allowed"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+      "repo": "sympy/sympy",
+      "base_commit": "fdc707f73a65a429935c01532cd3970d3355eab6",
+      "test_commands": []
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "4b452338f914d4f6b54704222d70ae8a746e3db5",
+      "test_commands": [
+        "python3 -m pytest tests/test_domain_py.py::test_info_field_list_var"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__deb49033",
+      "repo": "astropy/astropy",
+      "base_commit": "6500928dc0e57be8f06d1162eacc3ba5e2eff692",
+      "test_commands": [
+        "python3 -m pytest astropy/coordinates/tests/test_intermediate_transformations.py::test_itrs_topo_to_altaz_with_refraction astropy/coordinates/tests/test_intermediate_transformations.py::test_itrs_topo_to_hadec_with_refraction astropy/coordinates/tests/test_intermediate_transformations.py::test_cirs_itrs_topo astropy/coordinates/tests/test_intermediate_transformations.py::test_itrs_straight_overhead"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__71f348da",
+      "repo": "astropy/astropy",
+      "base_commit": "0df94ff7097961e92fd7812036a24b145bc13ca8",
+      "test_commands": [
+        "python3 -m pytest astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py::test_coupled_world_slicing"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1d90db61",
+      "repo": "astropy/astropy",
+      "base_commit": "1a4462d72eb03f30dc83a879b1dd57aac8b2c18b",
+      "test_commands": [
+        "python3 -m pytest astropy/coordinates/tests/test_sky_coord.py::test_subclass_property_exception_error"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__e5a3bf2a",
+      "repo": "astropy/astropy",
+      "base_commit": "c0a24c1dc957a3b565294213f435fefb2ec99714",
+      "test_commands": [
+        "python3 -m pytest astropy/io/fits/tests/test_diff.py::TestDiff::test_identical_tables astropy/io/fits/tests/test_diff.py::TestDiff::test_different_table_data"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__93721db4",
+      "repo": "django/django",
+      "base_commit": "838e432e3e5519c5383d12018e6c78f8ec7833c1",
+      "test_commands": [
+        "python3 -m pytest tests/aggregation/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1a760e52",
+      "repo": "django/django",
+      "base_commit": "d26b2424437dabeeca94d7900b37d2df4410da0c",
+      "test_commands": [
+        "python3 -m pytest tests/auth_tests/test_validators.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__55a3ef80",
+      "repo": "django/django",
+      "base_commit": "e6588aa4e793b7f56f4cadbfa155b581e0efc59a",
+      "test_commands": [
+        "python3 -m pytest tests/model_forms/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__9a05fe0c",
+      "repo": "django/django",
+      "base_commit": "19fc6376ce67d01ca37a91ef2f55ef769f50513a",
+      "test_commands": [
+        "python3 -m pytest tests/delete/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2d5d4dcd",
+      "repo": "django/django",
+      "base_commit": "1f8382d34d54061eddc41df6994e20ee38c60907",
+      "test_commands": [
+        "python3 -m pytest tests/admin_filters/tests.py tests/model_fields/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__12d848d7",
+      "repo": "django/django",
+      "base_commit": "21b1d239125f1228e579b1ce8d94d4d5feadd2a6",
+      "test_commands": [
+        "python3 -m pytest tests/model_forms/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__7489fdd8",
+      "repo": "django/django",
+      "base_commit": "e065b293878b1e3ea56655aa9d33e87576cd77ff",
+      "test_commands": [
+        "python3 -m pytest tests/auth_tests/test_auth_backends.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__80c9776a",
+      "repo": "django/django",
+      "base_commit": "8dd5877f58f84f2b11126afbd0813e24545919ed",
+      "test_commands": [
+        "python3 -m pytest tests/ordering/models.py tests/ordering/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__607f6b9e",
+      "repo": "django/django",
+      "base_commit": "f618e033acd37d59b536d6e6126e6c5be18037f6",
+      "test_commands": [
+        "python3 -m pytest tests/aggregation/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__6f3e4cd9",
+      "repo": "django/django",
+      "base_commit": "350123f38c2b6217c38d70bfbd924a9ba3df1289",
+      "test_commands": [
+        "python3 -m pytest tests/user_commands/management/commands/mutually_exclusive_required.py tests/user_commands/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__e97ac668",
+      "repo": "django/django",
+      "base_commit": "b1d6b35e146aea83b171c1b921178bbaae2795ed",
+      "test_commands": [
+        "python3 -m pytest tests/auth_tests/test_forms.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__3e44d93a",
+      "repo": "django/django",
+      "base_commit": "e02f67ef2d03d48128e7a118bf75f0418e24e8ac",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_writer.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__409b7811",
+      "repo": "django/django",
+      "base_commit": "c2678e49759e5c4c329bff0eeca2886267005d21",
+      "test_commands": [
+        "python3 -m pytest tests/invalid_models_tests/test_models.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__bdde6d9c",
+      "repo": "django/django",
+      "base_commit": "89d41cba392b759732ba9f1db4ff29ed47da6a56",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_writer.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__81f2c925",
+      "repo": "django/django",
+      "base_commit": "5573a54d409bb98b5c5acdb308310bed02d392c2",
+      "test_commands": [
+        "python3 -m pytest tests/admin_changelist/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__dc72c033",
+      "repo": "django/django",
+      "base_commit": "e8fcdaad5c428878d0a5d6ba820d957013f75595",
+      "test_commands": [
+        "python3 -m pytest tests/admin_docs/test_utils.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__986c9e85",
+      "repo": "django/django",
+      "base_commit": "3fb7c12158a2402f0f80824f6778112071235803",
+      "test_commands": [
+        "python3 -m pytest tests/forms_tests/widget_tests/test_checkboxinput.py tests/postgres_tests/test_array.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__497deb6f",
+      "repo": "django/django",
+      "base_commit": "335c9c94acf263901fb023404408880245b0c4b4",
+      "test_commands": [
+        "python3 -m pytest tests/model_forms/models.py tests/model_forms/test_modelchoicefield.py tests/model_forms/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__16c72e4c",
+      "repo": "django/django",
+      "base_commit": "7fa1a93c6c8109010a6ff3f604fda83b604e0e97",
+      "test_commands": [
+        "python3 -m pytest tests/project_template/test_settings.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__61a7a81e",
+      "repo": "django/django",
+      "base_commit": "fa5e7e46d875d4143510944f19d79df7b1739bab",
+      "test_commands": [
+        "python3 -m pytest tests/expressions/models.py tests/expressions/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__90f381a2",
+      "repo": "django/django",
+      "base_commit": "f2051eb8a7febdaaa43bd33bf5a6108c5f428e59",
+      "test_commands": [
+        "python3 -m pytest tests/invalid_models_tests/test_models.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2c34be8a",
+      "repo": "django/django",
+      "base_commit": "22a59c01c00cf9fbefaee0e8e67fab82bbaf1fd2",
+      "test_commands": [
+        "python3 -m pytest tests/expressions/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__5555e84c",
+      "repo": "django/django",
+      "base_commit": "f83b44075dafa429d59e8755aa47e15577cc49f9",
+      "test_commands": [
+        "python3 -m pytest tests/model_fields/test_decimalfield.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4d207ce8",
+      "repo": "django/django",
+      "base_commit": "78ad4b4b0201003792bfdbf1a7781cbc9ee03539",
+      "test_commands": [
+        "python3 -m pytest tests/queries/models.py tests/queries/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__05a89a66",
+      "repo": "django/django",
+      "base_commit": "fbe82f82555bc25dccb476c749ca062f0b522be3",
+      "test_commands": [
+        "python3 -m pytest tests/model_forms/models.py tests/model_forms/tests.py tests/validation/models.py tests/validation/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__84effcbc",
+      "repo": "django/django",
+      "base_commit": "7af8f4127397279d19ef7c7899e93018274e2f9b",
+      "test_commands": [
+        "python3 -m pytest tests/queries/test_qs_combinators.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__abfdb2c5",
+      "repo": "django/django",
+      "base_commit": "156a2138db20abc89933121e4ff2ee2ce56a173a",
+      "test_commands": [
+        "python3 -m pytest tests/messages_tests/test_cookie.py tests/responses/test_cookie.py tests/sessions_tests/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__5c82134f",
+      "repo": "django/django",
+      "base_commit": "ece18207cbb64dd89014e279ac636a6c9829828e",
+      "test_commands": [
+        "python3 -m pytest tests/file_storage/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1ae3c3bd",
+      "repo": "django/django",
+      "base_commit": "71ae1ab0123582cc5bfe0f7d5f4cc19a9412f396",
+      "test_commands": [
+        "python3 -m pytest tests/queries/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__f8da42bc",
+      "repo": "django/django",
+      "base_commit": "2a55431a5678af52f669ffe7dff3dd0bd21727f8",
+      "test_commands": [
+        "python3 -m pytest tests/expressions_window/models.py tests/expressions_window/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__ee10f0e4",
+      "repo": "django/django",
+      "base_commit": "6599608c4d0befdcb820ddccce55f183f247ae4f",
+      "test_commands": [
+        "python3 -m pytest tests/view_tests/tests/test_debug.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__d2a786e2",
+      "repo": "django/django",
+      "base_commit": "b7da588e883e12b8ac3bb8a486e654e30fc1c6c8",
+      "test_commands": [
+        "python3 -m pytest tests/user_commands/management/commands/outputwrapper.py tests/user_commands/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__768d44e5",
+      "repo": "django/django",
+      "base_commit": "7f9e4524d6b23424cf44fbe1bf1f4e70f6bb066e",
+      "test_commands": [
+        "python3 -m pytest tests/auth_tests/models/__init__.py tests/auth_tests/models/with_custom_email_field.py tests/auth_tests/test_models.py tests/auth_tests/test_tokens.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__c923cfa8",
+      "repo": "django/django",
+      "base_commit": "bef6f7584280f1cc80e5e2d80b7ad073a93d26ec",
+      "test_commands": [
+        "python3 -m pytest tests/admin_scripts/tests.py tests/utils_tests/test_autoreload.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__c4c8d376",
+      "repo": "django/django",
+      "base_commit": "0c42cdf0d2422f4c080e93594d5d15381d6e955e",
+      "test_commands": [
+        "python3 -m pytest tests/check_framework/test_model_checks.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__45db86cf",
+      "repo": "django/django",
+      "base_commit": "45814af6197cfd8f4dc72ee43b90ecde305a1d5a",
+      "test_commands": [
+        "python3 -m pytest tests/expressions/tests.py tests/queries/test_q.py tests/queryset_pickle/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__227490c2",
+      "repo": "django/django",
+      "base_commit": "5a8e8f80bb82a867eab7e4d9d099f21d0a976d22",
+      "test_commands": [
+        "python3 -m pytest tests/utils_tests/test_autoreload.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__a7a5e8ed",
+      "repo": "django/django",
+      "base_commit": "a708f39ce67af174df90c5b5e50ad1976cec7cb8",
+      "test_commands": [
+        "python3 -m pytest tests/validators/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__01527b89",
+      "repo": "django/django",
+      "base_commit": "06fd4df41afb5aa1d681b853c3c08d8c688ca3a5",
+      "test_commands": [
+        "python3 -m pytest tests/aggregation_regress/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1ad7449c",
+      "repo": "django/django",
+      "base_commit": "de32fe83a2e4a20887972c69a0693b94eb25a88b",
+      "test_commands": [
+        "python3 -m pytest tests/admin_views/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__ac705f35",
+      "repo": "django/django",
+      "base_commit": "5e04e84d67da8163f365e9f5fcd169e2630e2873",
+      "test_commands": [
+        "python3 -m pytest tests/schema/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1c5aa714",
+      "repo": "django/django",
+      "base_commit": "8c3bd0b708b488a1f6e8bd8cc6b96569904605be",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_executor.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__31d4fe9d",
+      "repo": "django/django",
+      "base_commit": "6a5ef557f80a8eb6a758ebe99c8bb477ca47459e",
+      "test_commands": [
+        "python3 -m pytest tests/utils_tests/test_html.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__0006beec",
+      "repo": "django/django",
+      "base_commit": "4e8121e8e42a24acc3565851c9ef50ca8322b15c",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_state.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__c20c3c4f",
+      "repo": "django/django",
+      "base_commit": "004b4620f6f4ad87261e149898940f2dcd5757ef",
+      "test_commands": [
+        "python3 -m pytest tests/decorators/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__994d041f",
+      "repo": "django/django",
+      "base_commit": "d89f976bddb49fb168334960acc8979c3de991fa",
+      "test_commands": [
+        "python3 -m pytest tests/utils_tests/test_timezone.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__a5ec0eec",
+      "repo": "django/django",
+      "base_commit": "a754b82dac511475b6276039471ccd17cc64aeb8",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_operations.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__b10492be",
+      "repo": "django/django",
+      "base_commit": "e1d673c373a7d032060872b690a92fc95496612e",
+      "test_commands": [
+        "python3 -m pytest tests/admin_changelist/admin.py tests/admin_changelist/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__d105d187",
+      "repo": "django/django",
+      "base_commit": "dd528cb2cefc0db8b91a7ff0a2bc87305b976597",
+      "test_commands": [
+        "python3 -m pytest tests/template_tests/filter_tests/test_json_script.py tests/utils_tests/test_html.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__0b74a2c7",
+      "repo": "django/django",
+      "base_commit": "a7e7043c8746933dafce652507d3b821801cdc7d",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_autodetector.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2e3d6eae",
+      "repo": "django/django",
+      "base_commit": "361bb8f786f112ee275be136795c0b1ecefff928",
+      "test_commands": [
+        "python3 -m pytest tests/backends/base/test_creation.py tests/migrations/test_executor.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__c9656d7a",
+      "repo": "django/django",
+      "base_commit": "71e7c8e73712419626f1c2b6ec036e8559a2d667",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_autodetector.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__fb07ed8b",
+      "repo": "django/django",
+      "base_commit": "770d3e6a4ce8e0a91a9e27156036c1985e74d4a3",
+      "test_commands": [
+        "python3 -m pytest tests/expressions/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__6809df19",
+      "repo": "django/django",
+      "base_commit": "e0442a628eb480eac6a7888aed5a86f83499e299",
+      "test_commands": [
+        "python3 -m pytest tests/admin_widgets/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__f667fa43",
+      "repo": "django/django",
+      "base_commit": "d90e34c61b27fba2527834806639eebbcfab9631",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_optimizer.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__f3695f8d",
+      "repo": "django/django",
+      "base_commit": "9ffd4eae2ce7a7100c98f681e2b6ab818df384a4",
+      "test_commands": [
+        "python3 -m pytest tests/model_inheritance_regress/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__fd8123b1",
+      "repo": "django/django",
+      "base_commit": "694cf458f16b8d340a3195244196980b2dec34fd",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_base.py tests/migrations/test_operations.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__5c1509d5",
+      "repo": "django/django",
+      "base_commit": "647480166bfe7532e8c471fef0146e3a17e6c0c9",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_operations.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4e7b7c81",
+      "repo": "django/django",
+      "base_commit": "8c0886b068ba4e224dd78104b93c9638b860b398",
+      "test_commands": [
+        "python3 -m pytest tests/i18n/tests.py tests/template_tests/filter_tests/test_date.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2ab7d0fc",
+      "repo": "django/django",
+      "base_commit": "5eb6a2b33d70b9889e1cafa12594ad6f80773d3a",
+      "test_commands": [
+        "python3 -m pytest tests/proxy_models/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__60bc9e86",
+      "repo": "django/django",
+      "base_commit": "37c5b8c07be104fd5288cd87f101e48cb7a40298",
+      "test_commands": [
+        "python3 -m pytest tests/template_tests/filter_tests/test_floatformat.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2ccbdc72",
+      "repo": "django/django",
+      "base_commit": "63884829acd207404f2a5c3cc1d6b4cd0a822b70",
+      "test_commands": [
+        "python3 -m pytest tests/expressions_case/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__183a2a5b",
+      "repo": "django/django",
+      "base_commit": "2480554dc4ada4ecf3f6a08e318735a2e50783f3",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_autodetector.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__3f745086",
+      "repo": "django/django",
+      "base_commit": "7e6b537f5b92be152779fc492bb908d27fe7c52a",
+      "test_commands": [
+        "python3 -m pytest tests/fixtures_regress/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__afcc47be",
+      "repo": "django/django",
+      "base_commit": "0c3981eb5094419fe200eb46c71b5376a2266166",
+      "test_commands": [
+        "python3 -m pytest tests/annotations/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__ebf021d0",
+      "repo": "django/django",
+      "base_commit": "321ecb40f4da842926e1bc07e11df4aabe53ca4b",
+      "test_commands": [
+        "python3 -m pytest tests/aggregation/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4fb8fc10",
+      "repo": "django/django",
+      "base_commit": "6c86495bcee22eac19d7fb040b2988b830707cbd",
+      "test_commands": [
+        "python3 -m pytest tests/utils_tests/test_timesince.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__8f9e4358",
+      "repo": "django/django",
+      "base_commit": "1250483ebf73f7a82ff820b94092c63ce4238264",
+      "test_commands": [
+        "python3 -m pytest tests/user_commands/management/commands/subparser_vanilla.py tests/user_commands/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1efc2b51",
+      "repo": "django/django",
+      "base_commit": "39f83765e12b0e5d260b7939fc3fe281d879b279",
+      "test_commands": [
+        "python3 -m pytest tests/template_tests/filter_tests/test_floatformat.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__6cf8c11d",
+      "repo": "django/django",
+      "base_commit": "bd366ca2aeffa869b7dbc0b0aa01caea75e6dc31",
+      "test_commands": [
+        "python3 -m pytest tests/admin_views/test_templatetags.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__914c325d",
+      "repo": "django/django",
+      "base_commit": "9b224579875e30203d079cc2fee83b116d98eb78",
+      "test_commands": [
+        "python3 -m pytest tests/auth_tests/test_basic.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__cecff61c",
+      "repo": "django/django",
+      "base_commit": "0b0998dc151feb77068e2387c34cc50ef6b356ae",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_optimizer.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__60b000ec",
+      "repo": "django/django",
+      "base_commit": "f64fd47a7627ed6ffe2df2a32ded6ee528a784eb",
+      "test_commands": [
+        "python3 -m pytest tests/model_formsets/test_uuid.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__e2250ebc",
+      "repo": "django/django",
+      "base_commit": "953f29f700a60fc09b08b2c2270c12c447490c6a",
+      "test_commands": [
+        "python3 -m pytest tests/apps/tests.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4b691a35",
+      "repo": "django/django",
+      "base_commit": "4a72da71001f154ea60906a2f74898d32b7322a7",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_writer.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__02b5862c",
+      "repo": "django/django",
+      "base_commit": "f8fab6f90233c7114d642dfe01a4e6d4cb14ee7d",
+      "test_commands": [
+        "python3 -m pytest tests/migrations/test_commands.py"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__bebfd692",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "d65c9ca20ddf81ef91199e6d819f9d3506ef477c",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_axes.py::test_inverted_limits"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__5d44a351",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "6786f437df54ca7780a047203cbcfaa1db8dc542",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_widgets.py::test_span_selector_bound[horizontal] lib/matplotlib/tests/test_widgets.py::test_span_selector_bound[vertical]"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__34e61891",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a0d2e399729d36499a1924e5ca5bc067c8396810",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_axes.py::test_shared_axes_clear[png]"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__35f76ab1",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "c6c7ec1978c22ae2c704555a873d0ec6e1e2eaa8",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_colorbar.py::test_colorbar_extend_drawedges[both-1-res0] lib/matplotlib/tests/test_colorbar.py::test_colorbar_extend_drawedges[min-0-res1] lib/matplotlib/tests/test_colorbar.py::test_colorbar_extend_drawedges[max-0-res2]"
+      ]
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__9c470c46",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a7b7260bf06c20d408215d95ce20a1a01c12e5b1",
+      "test_commands": [
+        "python3 -m pytest lib/matplotlib/tests/test_dates.py::test_offset_changes"
+      ]
+    }
+  ],
+  "conditions": [
+    "bm25_flat",
+    "hybrid_flat",
+    "graph_pack_no_call",
+    "graph_pack"
+  ],
+  "runner_backend": "codex_cli",
+  "provider": "Azure OpenAI",
+  "model": "gpt-5.5",
+  "azure_deployment": "gpt-5.5",
+  "image": "registry.example.com/repo-graph-pack-benchmark:gpt55-codex-repair25-v2",
+  "image_tag": "gpt55-codex-repair25-v2",
+  "image_digest": "sha256:ce5f00f70eceb3188b97817de53b77ee6819a05104c1387e69ffe31c497d1400",
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog_path": "model-catalogs/gpt-5.5-400k.json",
+  "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+  "container_plan": {
+    "tasks_per_container": 5,
+    "task_groups": 20,
+    "condition_count": 4,
+    "container_count": 80,
+    "max_concurrent_create_requests": 10
+  },
+  "codex_settings": {
+    "RGP_CODEX_FULL_AUTO": "true",
+    "RGP_CODEX_APPROVAL_POLICY": "never",
+    "RGP_CODEX_SANDBOX": "workspace-write"
+  },
+  "pass1_contract": {
+    "one_first_attempt_per_task": true,
+    "no_reranking_multiple_patches": true,
+    "no_manual_patch_selection": true,
+    "no_task_specific_intervention_after_failure": true,
+    "official_harness_decides_resolved": true,
+    "resolved_over_total_reported": true
+  },
+  "launch_command": "AZURE_OPENAI_BASE_URL=\"https://amuly-mh65e9uu-eastus2.cognitiveservices.azure.com/openai/v1\" \\\nAZURE_OPENAI_DEPLOYMENT=\"gpt-5.5\" \\\nRGP_CODEX_FULL_AUTO=true \\\nRGP_CODEX_APPROVAL_POLICY=never \\\nRGP_CODEX_SANDBOX=workspace-write \\\n./scripts/deploy_parallel_benchmark.sh \\\n  --benchmark swebench_verified \\\n  --manifest manifests/contextbench_verified_python.jsonl \\\n  --task-ids-file manifests/repair_slice_100_task_ids.txt \\\n  --conditions bm25_flat,hybrid_flat,graph_pack_no_call,graph_pack \\\n  --run-name 20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1 \\\n  --container-prefix gpt55-codex-repair100-paired-v1 \\\n  --model-backend codex_cli \\\n  --model-name gpt-5.5 \\\n  --image-tag gpt55-codex-repair25-v2 \\\n  --tasks-per-container 5 \\\n  --max-concurrent 10",
+  "artifact_locations": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1/raw/<condition>/group_<id>/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1/",
+    "run_data_manifest": "run_data/manifests/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1.json",
+    "run_data_summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1.json",
+    "run_data_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_v1.md"
+  }
+}

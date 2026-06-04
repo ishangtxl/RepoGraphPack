@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111827; }
+    .title { font-size: 18px; font-weight: 700; }
+    .label { font-size: 12px; }
+    .small { font-size: 11px; }
+    .axis { stroke: #374151; stroke-width: 1; }
+    .grid { stroke: #E5E7EB; stroke-width: 1; }
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+<text x="170" y="34" class="title">Paired Repair Outcomes vs GraphPack</text>
+<line x1="170.0" y1="70" x2="170.0" y2="305" class="grid"/>
+<text x="170.0" y="329" class="small" text-anchor="middle">0</text>
+<line x1="333.8" y1="70" x2="333.8" y2="305" class="grid"/>
+<text x="333.8" y="329" class="small" text-anchor="middle">25</text>
+<line x1="497.5" y1="70" x2="497.5" y2="305" class="grid"/>
+<text x="497.5" y="329" class="small" text-anchor="middle">50</text>
+<line x1="661.2" y1="70" x2="661.2" y2="305" class="grid"/>
+<text x="661.2" y="329" class="small" text-anchor="middle">75</text>
+<line x1="825.0" y1="70" x2="825.0" y2="305" class="grid"/>
+<text x="825.0" y="329" class="small" text-anchor="middle">100</text>
+<line x1="170" y1="305" x2="825" y2="305" class="axis"/>
+<text x="158" y="130" class="label" text-anchor="end">BM25 flat</text>
+<rect x="170.0" y="110" width="222.7" height="34" fill="#1F4E79" stroke="white"/>
+<text x="281.4" y="132" class="small" text-anchor="middle">34</text>
+<rect x="392.7" y="110" width="58.9" height="34" fill="#B91C1C" stroke="white"/>
+<text x="422.2" y="132" class="small" text-anchor="middle">9</text>
+<rect x="451.7" y="110" width="307.8" height="34" fill="#9CA3AF" stroke="white"/>
+<text x="605.6" y="132" class="small" text-anchor="middle">47</text>
+<rect x="759.5" y="110" width="65.5" height="34" fill="#E5E7EB" stroke="white"/>
+<text x="792.2" y="132" class="small" text-anchor="middle">10</text>
+<text x="158" y="200" class="label" text-anchor="end">Hybrid flat</text>
+<rect x="170.0" y="180" width="235.8" height="34" fill="#1F4E79" stroke="white"/>
+<text x="287.9" y="202" class="small" text-anchor="middle">36</text>
+<rect x="405.8" y="180" width="52.4" height="34" fill="#B91C1C" stroke="white"/>
+<text x="432.0" y="202" class="small" text-anchor="middle">8</text>
+<rect x="458.2" y="180" width="294.8" height="34" fill="#9CA3AF" stroke="white"/>
+<text x="605.6" y="202" class="small" text-anchor="middle">45</text>
+<rect x="752.9" y="180" width="72.0" height="34" fill="#E5E7EB" stroke="white"/>
+<text x="789.0" y="202" class="small" text-anchor="middle">11</text>
+<text x="158" y="270" class="label" text-anchor="end">GraphPack no-call</text>
+<rect x="170.0" y="250" width="39.3" height="34" fill="#1F4E79" stroke="white"/>
+<text x="189.7" y="272" class="small" text-anchor="middle">6</text>
+<rect x="209.3" y="250" width="19.6" height="34" fill="#B91C1C" stroke="white"/>
+<rect x="229.0" y="250" width="491.2" height="34" fill="#9CA3AF" stroke="white"/>
+<text x="474.6" y="272" class="small" text-anchor="middle">75</text>
+<rect x="720.2" y="250" width="104.8" height="34" fill="#E5E7EB" stroke="white"/>
+<text x="772.6" y="272" class="small" text-anchor="middle">16</text>
+<rect x="170" y="360" width="13" height="13" fill="#1F4E79" stroke="#D1D5DB"/>
+<text x="188" y="371" class="small">GraphPack wins</text>
+<rect x="335" y="360" width="13" height="13" fill="#B91C1C" stroke="#D1D5DB"/>
+<text x="353" y="371" class="small">Baseline wins</text>
+<rect x="500" y="360" width="13" height="13" fill="#9CA3AF" stroke="#D1D5DB"/>
+<text x="518" y="371" class="small">Tie resolved</text>
+<rect x="665" y="360" width="13" height="13" fill="#E5E7EB" stroke="#D1D5DB"/>
+<text x="683" y="371" class="small">Tie unresolved</text>
+</svg>

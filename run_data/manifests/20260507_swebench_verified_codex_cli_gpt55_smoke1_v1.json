@@ -1,0 +1,65 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_smoke1_v1",
+  "status": "completed_needs_rerun",
+  "created_at": "2026-05-07",
+  "purpose": "One-task GPT-5.5 Codex CLI ACI smoke before any larger repair benchmark.",
+  "benchmark": "swebench_verified",
+  "manifest": "manifests/repair_slice_15.jsonl",
+  "task_ids": [
+    "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e"
+  ],
+  "conditions": [
+    "graph_pack"
+  ],
+  "model_backend": "codex_cli",
+  "model_name": "gpt-5.5",
+  "azure": {
+    "resource_group": "rg-repo-graph-pack-benchmark",
+    "acr_name": "crrepographpack",
+    "storage_account": "strepographpack",
+    "file_share": "benchmark-results",
+    "container_prefix": "gpt55-codex-smoke1"
+  },
+  "codex": {
+    "full_auto": true,
+    "approval_policy": "never",
+    "sandbox": "workspace-write",
+    "model_catalog_path": "/app/model-catalogs/gpt-5.5-400k.json",
+    "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+    "cli_version": "codex-cli 0.128.0"
+  },
+  "image": {
+    "repository": "repo-graph-pack-benchmark",
+    "tag": "gpt55-codex-smoke1",
+    "digest": "sha256:50bd9b435fed58d66864c57e2f07901c19a8434abfde5fc2a71f467de93ec8df",
+    "pushed_at": "2026-05-06T18:52:04Z"
+  },
+  "commands": {
+    "build": "az acr build -g rg-repo-graph-pack-benchmark -r crrepographpack --image repo-graph-pack-benchmark:gpt55-codex-smoke1 --image repo-graph-pack-benchmark:latest /tmp/rgp_codex_build_context",
+    "deploy": "AZURE_OPENAI_BASE_URL=https://amuly-mh65e9uu-eastus2.cognitiveservices.azure.com/openai/v1 AZURE_OPENAI_DEPLOYMENT=gpt-5.5 RGP_CODEX_FULL_AUTO=true RGP_CODEX_APPROVAL_POLICY=never RGP_CODEX_SANDBOX=workspace-write ./scripts/deploy_parallel_benchmark.sh --benchmark swebench_verified --manifest manifests/repair_slice_15.jsonl --conditions graph_pack --run-name 20260507_swebench_verified_codex_cli_gpt55_smoke1_v1 --container-prefix gpt55-codex-smoke1 --model-backend codex_cli --model-name gpt-5.5 --image-tag gpt55-codex-smoke1 --tasks-per-container 1 --max-concurrent 1 --task-ids SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+    "collect": "./scripts/collect_benchmark_results.sh 20260507_swebench_verified_codex_cli_gpt55_smoke1_v1",
+    "cleanup": "az container delete -g rg-repo-graph-pack-benchmark -n gpt55-codex-smoke1-gf0 --yes"
+  },
+  "artifacts": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_smoke1_v1/raw/graph_pack/group_0/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_smoke1_v1/",
+    "run_data_report": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_smoke1_v1.md",
+    "run_data_summary": "run_data/summaries/20260507_swebench_verified_codex_cli_gpt55_smoke1_v1.json"
+  },
+  "gate": {
+    "patch_nonempty": true,
+    "patch_applied": true,
+    "tests_recorded": true,
+    "telemetry_saved": true,
+    "evaluation_bundle_saved": false,
+    "metadata_confirms_codex_cli": true,
+    "metadata_confirms_gpt55": true,
+    "decision": "rerun",
+    "reasons": [
+      "Codex CLI generated a nonempty workspace diff and the harness recorded it as already applied.",
+      "The collected Azure result did not include evaluation_bundle.json, so the smoke package is incomplete.",
+      "The benchmark test command failed in environment setup/runtime with NumPy 2.0 incompatibility: np.unicode_ was removed.",
+      "Next run should enable repair environment preparation and upload evaluation_bundles.tar.gz."
+    ]
+  }
+}

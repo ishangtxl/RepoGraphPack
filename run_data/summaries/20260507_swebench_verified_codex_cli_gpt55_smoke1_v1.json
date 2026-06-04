@@ -1,0 +1,43 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_smoke1_v1",
+  "benchmark": "swebench_verified",
+  "condition": "graph_pack",
+  "model_backend": "codex_cli",
+  "model_name": "gpt-5.5",
+  "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+  "image_digest": "sha256:50bd9b435fed58d66864c57e2f07901c19a8434abfde5fc2a71f467de93ec8df",
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+  "artifact_locations": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_smoke1_v1/raw/graph_pack/group_0/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_smoke1_v1/"
+  },
+  "metrics": {
+    "patch_nonempty": true,
+    "patch_applied": true,
+    "tests_recorded": true,
+    "telemetry_saved": true,
+    "evaluation_bundle_saved": false,
+    "metadata_confirms_codex_cli": true,
+    "metadata_confirms_gpt55": true,
+    "resolved": false,
+    "tests_passed": false,
+    "file_f1": 0.4,
+    "line_f1": 0.0,
+    "input_tokens": 216783,
+    "output_tokens": 2664,
+    "cached_input_tokens": 180480,
+    "injected_tokens_est": 1658,
+    "test_command_count": 1,
+    "failed_test_command_count": 1
+  },
+  "gate": {
+    "decision": "rerun",
+    "reasons": [
+      "Codex CLI generated a nonempty patch and the harness recorded patch application.",
+      "Telemetry and test command results were saved.",
+      "evaluation_bundle.json was not present in the collected smoke package.",
+      "The test command failed with NumPy 2.0 incompatibility before valid repair scoring."
+    ]
+  }
+}

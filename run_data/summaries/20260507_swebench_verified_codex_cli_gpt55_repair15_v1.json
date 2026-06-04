@@ -1,0 +1,204 @@
+{
+  "run_name": "20260507_swebench_verified_codex_cli_gpt55_repair15_v1",
+  "benchmark": "swebench_verified",
+  "condition": "graph_pack",
+  "model_backend": "codex_cli",
+  "model_name": "gpt-5.5",
+  "provider": "Azure OpenAI",
+  "task_count": 15,
+  "image_digest": "sha256:f62f1a5e9b341b507a6c38fe794aa64df1c5ac378b1d89145e76c29ccdfefa02",
+  "codex_cli_version": "codex-cli 0.128.0",
+  "model_catalog_sha256": "5f51da0631a47335c6d56b88c56669316b2b39d749b703c4f644d9a77c649454",
+  "artifact_locations": {
+    "azure_results": "/results/20260507_swebench_verified_codex_cli_gpt55_repair15_v1/raw/graph_pack/",
+    "local_results": "benchmark_runs/20260507_swebench_verified_codex_cli_gpt55_repair15_v1/"
+  },
+  "metrics": {
+    "completed_tasks": 15,
+    "valid_eval_bundles": 15,
+    "infrastructure_failures": 4,
+    "resolved": 10,
+    "pass1": 0.666667,
+    "pass1_ci95_low": 0.417131,
+    "pass1_ci95_high": 0.848239,
+    "patch_nonempty_count": 15,
+    "patch_applied_count": 15,
+    "tests_recorded_count": 14,
+    "telemetry_saved_groups": 15,
+    "eval_bundle_saved_count": 15
+  },
+  "per_task": [
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__0f3c174a",
+      "resolved": false,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "test_failure_after_valid_env",
+      "failure_summary": "========================= 2 warnings, 1 error in 0.35s ========================="
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1ce4c38e",
+      "resolved": false,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "repair_env_dependency_failure",
+      "failure_summary": "E   ModuleNotFoundError: No module named 'hypothesis'"
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__1eaeabf4",
+      "resolved": false,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": false,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "missing_test_commands",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__20eb5bc8",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__28ed0b77",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__2e76c8cd",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__3185b834",
+      "resolved": false,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "repair_env_dependency_failure",
+      "failure_summary": "UserWarning: could not determine astropy package version; this indicates a broken installation"
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__42ae5e9f",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__46dc77a5",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__4f685b8e",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__681ea2b6",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__90532e38",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__96afaad2",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__bdec299d",
+      "resolved": false,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "python_version_compatibility_failure",
+      "failure_summary": "E   TypeError: code expected at least 16 arguments, got 15"
+    },
+    {
+      "task_id": "SWE-Bench-Verified__python__maintenance__bugfix__dded0f96",
+      "resolved": true,
+      "patch_nonempty": true,
+      "patch_applied": true,
+      "tests_recorded": true,
+      "telemetry_saved": true,
+      "eval_bundle_saved": true,
+      "failure_category": "resolved",
+      "failure_summary": ""
+    }
+  ],
+  "gate": {
+    "decision": "fail_infrastructure",
+    "reasons": [
+      "infrastructure/validity failures: 4",
+      "test commands recorded for 14/15 tasks"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" role="img">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111827; }
+    .title { font-size: 20px; font-weight: 700; }
+    .box-title { font-size: 14px; font-weight: 700; }
+    .box-text { font-size: 12px; }
+    .small { font-size: 11px; fill: #374151; }
+    .box { fill: #F9FAFB; stroke: #CBD5E1; stroke-width: 1.5; rx: 8; }
+    .method { fill: #EFF6FF; stroke: #1F4E79; }
+    .eval { fill: #ECFDF5; stroke: #2E7D74; }
+    .arrow { stroke: #334155; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="40" y="36" class="title">RepoGraphPack Evaluation Pipeline</text>
+
+  <rect x="40" y="75" width="155" height="115" class="box"/>
+  <text x="58" y="103" class="box-title">Task Input</text>
+  <text x="58" y="130" class="box-text">Issue statement</text>
+  <text x="58" y="150" class="box-text">Repository snapshot</text>
+  <text x="58" y="170" class="box-text">Test commands</text>
+
+  <rect x="245" y="75" width="165" height="115" class="box method"/>
+  <text x="263" y="103" class="box-title">Repository Graph</text>
+  <text x="263" y="130" class="box-text">Python AST symbols</text>
+  <text x="263" y="150" class="box-text">Imports and tests</text>
+  <text x="263" y="170" class="box-text">Call expansion</text>
+
+  <rect x="460" y="75" width="165" height="115" class="box method"/>
+  <text x="478" y="103" class="box-title">Context Packing</text>
+  <text x="478" y="130" class="box-text">Seed retrieval</text>
+  <text x="478" y="150" class="box-text">Line anchoring</text>
+  <text x="478" y="170" class="box-text">Budgeted snippets</text>
+
+  <rect x="675" y="75" width="165" height="115" class="box"/>
+  <text x="693" y="103" class="box-title">Codex CLI Agent</text>
+  <text x="693" y="130" class="box-text">Azure OpenAI gpt-5.5</text>
+  <text x="693" y="150" class="box-text">Workspace edit</text>
+  <text x="693" y="170" class="box-text">Patch + telemetry</text>
+
+  <rect x="270" y="265" width="165" height="100" class="box eval"/>
+  <text x="288" y="293" class="box-title">ContextBench</text>
+  <text x="288" y="320" class="box-text">File F1 / Line F1</text>
+  <text x="288" y="340" class="box-text">AUC trajectory</text>
+
+  <rect x="545" y="265" width="185" height="100" class="box eval"/>
+  <text x="563" y="293" class="box-title">SWE-bench Slice</text>
+  <text x="563" y="320" class="box-text">Pass@1 resolved / total</text>
+  <text x="563" y="340" class="box-text">Patch/test validity gates</text>
+
+  <path d="M195 132 L245 132" class="arrow"/>
+  <path d="M410 132 L460 132" class="arrow"/>
+  <path d="M625 132 L675 132" class="arrow"/>
+  <path d="M542 190 L542 236 L352 236 L352 265" class="arrow"/>
+  <path d="M758 190 L758 236 L638 236 L638 265" class="arrow"/>
+
+  <text x="40" y="410" class="small">Flat baselines bypass graph construction and pack lexical/hybrid snippets directly. Graph ablations remove call expansion, line anchoring, or budget settings.</text>
+</svg>

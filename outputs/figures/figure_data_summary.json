@@ -1,0 +1,119 @@
+{
+  "figures": [
+    "contextbench_file_line_f1.svg",
+    "repair100_pass1.svg",
+    "repair100_paired_wins_losses.svg",
+    "repair100_mechanism_ablation.svg",
+    "repair100_token_vs_pass1.svg",
+    "repographpack_method_pipeline.svg"
+  ],
+  "sources": {
+    "contextbench": "artifacts/contextbench_official/full266_v3_gpt55/official_metrics_5way.csv",
+    "repair100": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair100_paired_comparison_v1.md",
+    "mechanism": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair100_mechanism_ablation_v1.md",
+    "equal_budget": "run_data/reports/20260507_swebench_verified_codex_cli_gpt55_repair100_equal_budget_baselines_v1.md"
+  },
+  "contextbench": {
+    "bm25_flat": {
+      "file_f1": 0.176322,
+      "line_f1": 0.011241
+    },
+    "hybrid_flat": {
+      "file_f1": 0.098765,
+      "line_f1": 0.005037
+    },
+    "graph_pack_no_call": {
+      "file_f1": 0.259259,
+      "line_f1": 0.077049
+    },
+    "graph_pack": {
+      "file_f1": 0.284392,
+      "line_f1": 0.085157
+    }
+  },
+  "repair100_pass1": {
+    "bm25_flat": {
+      "resolved": 56,
+      "pass1": 0.56,
+      "ci95": [
+        0.4623,
+        0.6533
+      ],
+      "avg_input_tokens": 122032.69
+    },
+    "hybrid_flat": {
+      "resolved": 53,
+      "pass1": 0.53,
+      "ci95": [
+        0.4329,
+        0.6249
+      ],
+      "avg_input_tokens": 127022.92
+    },
+    "graph_pack_no_call": {
+      "resolved": 78,
+      "pass1": 0.78,
+      "ci95": [
+        0.6893,
+        0.85
+      ],
+      "avg_input_tokens": 302458.29
+    },
+    "graph_pack": {
+      "resolved": 81,
+      "pass1": 0.81,
+      "ci95": [
+        0.7222,
+        0.8749
+      ],
+      "avg_input_tokens": 287823.19
+    },
+    "bm25_flat_equal_budget": {
+      "resolved": 72,
+      "pass1": 0.72,
+      "ci95": [
+        0.6251,
+        0.7986
+      ],
+      "avg_input_tokens": 255922.64
+    },
+    "hybrid_flat_equal_budget": {
+      "resolved": 75,
+      "pass1": 0.75,
+      "ci95": [
+        0.657,
+        0.8245
+      ],
+      "avg_input_tokens": 258439.33
+    }
+  },
+  "mechanism_ablation": {
+    "GraphPack": 91,
+    "No call": 90,
+    "No line anchoring": 86,
+    "Smaller budget": 83,
+    "Larger budget": 80
+  },
+  "repair100_equal_budget": {
+    "bm25_flat_equal_budget": {
+      "resolved": 72,
+      "pass1": 0.72,
+      "ci95": [
+        0.6251,
+        0.7986
+      ],
+      "avg_input_tokens": 255922.64,
+      "avg_injected_tokens": 949.79
+    },
+    "hybrid_flat_equal_budget": {
+      "resolved": 75,
+      "pass1": 0.75,
+      "ci95": [
+        0.657,
+        0.8245
+      ],
+      "avg_input_tokens": 258439.33,
+      "avg_injected_tokens": 961.07
+    }
+  }
+}
